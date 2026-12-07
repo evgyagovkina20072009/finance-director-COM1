@@ -1,0 +1,3327 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Коммерческое предложение | Афанасьева Евгения Васильевна — Частный CFO</title>
+
+  <!-- Google Fonts: Inter with Cyrillic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- html2pdf.js for direct client-side PDF generation and download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure high-contrast dark navy executive palette with gold headings and emerald figures
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              600: '#274375',
+              700: '#1c335c',
+              800: '#132445',
+              850: '#0e1b36',
+              900: '#091328',
+              950: '#050b18',
+            },
+            gold: {
+              50: '#fefce8',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#f4d378',
+              400: '#eab840',
+              500: '#d49d27',
+              600: '#b37f19',
+              700: '#8c6112',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base dark navy canvas & high-contrast typography */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #f0f7ff;
+      background-color: #071024;
+      overflow-x: hidden;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Custom executive range slider on dark navy */
+    input[type="range"].exec-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"].exec-slider::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 9999px;
+      background: #1c335c;
+    }
+
+    input[type="range"].exec-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 22px;
+      width: 22px;
+      border-radius: 9999px;
+      background: #34d399;
+      border: 3px solid #f4d378;
+      margin-top: -8px;
+      box-shadow: 0 0 12px rgba(52, 211, 153, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input[type="range"].exec-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+      box-shadow: 0 0 16px rgba(244, 211, 120, 0.55);
+    }
+
+    input[type="range"].exec-slider::-moz-range-track {
+      height: 6px;
+      border-radius: 9999px;
+      background: #1c335c;
+    }
+
+    input[type="range"].exec-slider::-moz-range-thumb {
+      height: 22px;
+      width: 22px;
+      border-radius: 9999px;
+      background: #34d399;
+      border: 3px solid #f4d378;
+      box-shadow: 0 0 12px rgba(52, 211, 153, 0.45);
+    }
+
+    /* Print fallback layout */
+    @media print {
+      @page {
+        size: A4;
+        margin: 14mm 14mm 14mm 14mm;
+      }
+
+      body {
+        background: #071024 !important;
+        color: #f0f7ff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-only {
+        display: block !important;
+      }
+
+      .print-break-inside-avoid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+      }
+
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl, .shadow-2xl {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="antialiased bg-navy-950 text-sky-50 selection:bg-gold-300 selection:text-navy-950">
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR                                                    -->
+  <!-- ===================================================================== -->
+  <header class="no-print sticky top-0 z-40 bg-navy-950/90 backdrop-blur-md border-b border-navy-700/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand identity -->
+      <a href="#hero" class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-navy-800 text-gold-300 flex items-center justify-center font-semibold text-xs tracking-wider shrink-0 border border-gold-400/50">
+          CFO
+        </div>
+        <div class="truncate">
+          <p class="text-sm font-semibold text-gold-300 leading-tight truncate">Афанасьева Е.В.</p>
+          <p class="text-xs text-sky-200/80 leading-tight truncate">Частный финансовый директор</p>
+        </div>
+      </a>
+
+      <!-- Desktop Anchor Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-sky-200/90">
+        <a href="#calculator" class="hover:text-gold-300 transition-colors">Расчет эффекта</a>
+        <a href="#roadmap" class="hover:text-gold-300 transition-colors">План 90 дней</a>
+        <a href="#roles" class="hover:text-gold-300 transition-colors">Главбух vs CFO</a>
+        <a href="#economy" class="hover:text-gold-300 transition-colors">Экономика найма</a>
+        <a href="#packages" class="hover:text-gold-300 transition-colors">Форматы работы</a>
+      </nav>
+
+      <!-- Action buttons -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          id="openBuilderBtn"
+          title="Конструктор персональной ссылки"
+          class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-sky-100 bg-navy-850 hover:bg-navy-800 border border-navy-700 rounded-lg transition-colors"
+        >
+          <svg class="w-4 h-4 text-sky-300" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span class="hidden sm:inline">Настроить КП</span>
+        </button>
+
+        <button
+          type="button"
+          id="headerPrintBtn"
+          class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-sky-100 bg-navy-850 hover:bg-navy-800 border border-navy-600 rounded-lg transition-colors"
+        >
+          <svg class="w-4 h-4 text-sky-300" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span class="hidden sm:inline">PDF</span>
+        </button>
+
+        <a
+          href="#cta-section"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-navy-950 bg-gold-400 hover:bg-gold-300 rounded-lg transition-colors shadow-sm"
+        >
+          <span>Обсудить</span>
+          <svg class="w-3.5 h-3.5 text-navy-950" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY ROI SUMMARY BAR (Appears on scroll below Screen 1)             -->
+  <!-- ===================================================================== -->
+  <div
+    id="stickyRoiBar"
+    class="no-print fixed bottom-0 left-0 right-0 z-40 transform translate-y-full transition-transform duration-300 bg-navy-950/95 backdrop-blur-md text-white border-t border-gold-400/35 shadow-2xl"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+      <div class="flex items-center gap-4 sm:gap-8 overflow-x-auto">
+        <div class="shrink-0">
+          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Потенциал прибыли / год</p>
+          <p class="text-sm sm:text-base font-bold text-emerald-400 tabular-nums" id="stickyUpside">+0 млн ₽</p>
+        </div>
+        <div class="h-7 w-px bg-navy-700 shrink-0 hidden sm:block"></div>
+        <div class="shrink-0">
+          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Выбранный формат</p>
+          <p class="text-xs sm:text-sm font-medium text-white tabular-nums" id="stickyPackage">—</p>
+        </div>
+        <div class="h-7 w-px bg-navy-700 shrink-0 hidden md:block"></div>
+        <div class="shrink-0 hidden md:block">
+          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Прогноз ROI (12 мес.)</p>
+          <p class="text-sm font-bold text-emerald-400 tabular-nums" id="stickyRoi">0%</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0 ml-auto">
+        <a
+          id="stickyTelegramLink"
+          href="https://t.me/FinDir_EVA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-semibold bg-gold-400 hover:bg-gold-300 text-navy-950 rounded-lg transition-colors"
+        >
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>Написать в Telegram</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT                                                          -->
+  <!-- ===================================================================== -->
+  <main class="pb-24">
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 1: PERSONAL EXECUTIVE SUMMARY                                -->
+    <!-- =================================================================== -->
+    <section id="hero" class="relative bg-gradient-to-b from-navy-950 via-navy-900 to-navy-950 border-b border-navy-700/80 overflow-hidden">
+      <!-- Subtle architectural grid accent -->
+      <div class="absolute inset-0 pointer-events-none opacity-[0.07]" style="background-image: linear-gradient(#7dd3fc 1px, transparent 1px), linear-gradient(90deg, #7dd3fc 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Offer & Logical Value Chain -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Personalized badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-navy-600 text-xs font-medium text-sky-200">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span id="heroCompanyBadge">Индивидуальное коммерческое предложение • Бизнес с выручкой до 3 млрд ₽/год</span>
+            </div>
+
+            <!-- Main headline strictly balanced into two lines on desktop -->
+            <div class="space-y-4">
+              <h1 id="heroHeadline" class="text-2xl sm:text-[28px] lg:text-[27px] xl:text-[33px] font-semibold tracking-tight text-gold-300 leading-[1.2]">
+                Автоматизация управленческого учета<br class="hidden sm:inline" /> и сопровождение частного CFO
+              </h1>
+              <p class="text-base sm:text-lg text-sky-100/90 leading-relaxed max-w-2xl">
+                Оперативные и достоверные финансовые данные — прямой инструмент повышения скорости и точности управленческих решений, обеспечивающий системный рост рентабельности вашего бизнеса.
+              </p>
+            </div>
+
+            <!-- 4-Step Logical Value Chain -->
+            <div class="pt-2">
+              <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300/80 mb-3">
+                Логика экономического эффекта
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
+                <div class="p-3.5 rounded-xl bg-navy-850/90 border border-navy-700">
+                  <div class="text-xs font-semibold text-emerald-400 tabular-nums mb-1">01. Система</div>
+                  <div class="text-sm font-semibold text-gold-300 leading-snug">Автоматизация учета</div>
+                  <div class="text-xs text-sky-200/80 mt-1">Единый контур ДДС, ОПиУ и Баланса без ручного сбора</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-850/90 border border-navy-700">
+                  <div class="text-xs font-semibold text-emerald-400 tabular-nums mb-1">02. Скорость</div>
+                  <div class="text-sm font-semibold text-gold-300 leading-snug">Оперативность данных</div>
+                  <div class="text-xs text-sky-200/80 mt-1">Точные цифры к 3–5 числу вместо задержки на 30 дней</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-850/90 border border-navy-700">
+                  <div class="text-xs font-semibold text-emerald-400 tabular-nums mb-1">03. Управление</div>
+                  <div class="text-sm font-semibold text-gold-300 leading-snug">Точность решений</div>
+                  <div class="text-xs text-sky-200/80 mt-1">Сценарный расчет и юнит-экономика до затрат</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-emerald-950/60 border border-emerald-500/45 text-white">
+                  <div class="text-xs font-semibold text-emerald-400 tabular-nums mb-1">04. Результат</div>
+                  <div class="text-sm font-semibold text-gold-300 leading-snug">Рост рентабельности</div>
+                  <div class="text-xs text-sky-100/90 mt-1">Устранение утечек маржи и контроль прибыли</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="no-print flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+              <a
+                href="#calculator"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-navy-950 bg-gold-400 hover:bg-gold-300 rounded-xl shadow-lg shadow-gold-400/15 transition-all"
+              >
+                <span>Рассчитать эффект для вашего бизнеса</span>
+                <svg class="w-4 h-4 text-navy-950" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+              </a>
+              <a
+                href="#packages"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-sky-100 bg-navy-800 hover:bg-navy-700 border border-navy-600 rounded-xl transition-all"
+              >
+                <span>Перейти к форматам работы</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Personal Brand Executive Card (CFO Portrait) -->
+          <div class="lg:col-span-5 print-break-inside-avoid">
+            <div class="bg-navy-850 rounded-2xl border border-navy-600/80 shadow-2xl shadow-black/40 overflow-hidden">
+              <!-- Portrait Box -->
+              <div class="relative bg-gradient-to-b from-navy-800 to-navy-900 aspect-[4/4.3] overflow-hidden group">
+                <img
+                  id="heroCfoPhoto"
+                  src="./image.png_59fe1ac8.jpg"
+                  alt="Афанасьева Евгения Васильевна — Частный финансовый директор (CFO)"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover object-top"
+                  onerror="handlePhotoError(this)"
+                />
+                <!-- Executive subtle bottom gradient for badge legibility -->
+                <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-navy-950/95 via-navy-950/50 to-transparent"></div>
+
+                <!-- Overlay Nameplate -->
+                <div class="absolute bottom-4 left-5 right-5 text-white">
+                  <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-navy-900/80 border border-gold-400/50 backdrop-blur-sm text-[11px] font-medium text-gold-300 mb-1.5">
+                    Личная ответственность • Формат «Собственник ↔ CFO»
+                  </div>
+                  <h2 class="text-lg sm:text-xl font-semibold text-gold-300 tracking-tight leading-snug">
+                    Афанасьева Евгения Васильевна
+                  </h2>
+                  <p class="text-xs sm:text-sm text-sky-100">
+                    Частный финансовый директор (CFO)
+                  </p>
+                </div>
+
+                <!-- Local photo upload trigger (for preview and PDF printing) -->
+                <label
+                  for="cfoPhotoFileInput"
+                  class="no-print absolute top-3 right-3 cursor-pointer opacity-85 group-hover:opacity-100 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-navy-950/85 hover:bg-navy-900 text-sky-100 text-[11px] font-medium backdrop-blur-sm border border-gold-400/35 transition-all"
+                  title="Загрузить файл портрета с устройства для предпросмотра и печати PDF"
+                >
+                  <svg class="w-3.5 h-3.5 text-gold-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  <span id="photoUploadLabelText">Заменить фото</span>
+                </label>
+                <input id="cfoPhotoFileInput" type="file" accept="image/*" class="hidden" />
+              </div>
+
+              <!-- Executive Credentials & Guarantees -->
+              <div class="p-5 sm:p-6 space-y-3 bg-navy-850 border-t border-navy-700/80">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-md bg-emerald-500/15 border border-emerald-500/35 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <span class="text-sky-100 leading-snug">Прямое ведение проекта без передачи ассистентам</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-md bg-emerald-500/15 border border-emerald-500/35 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <span class="text-sky-100 leading-snug">Автоматизация 3-х отчетов на базе 1С, CRM и BI</span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-md bg-emerald-500/15 border border-emerald-500/35 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <span class="text-sky-100 leading-snug">Опыт управления финансами бизнеса до <span class="text-emerald-400 font-semibold tabular-nums">3 млрд ₽/год</span></span>
+                  </div>
+                  <div class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-md bg-emerald-500/15 border border-emerald-500/35 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    </span>
+                    <span class="text-sky-100 leading-snug">Строгий NDA и права доступа строго read-only</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 2: INTERACTIVE PROFITABILITY & CONTROL MODEL                 -->
+    <!-- =================================================================== -->
+    <section id="calculator" class="py-14 sm:py-20 bg-navy-900 border-b border-navy-700/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-3xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 1 • Экономическое обоснование</p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+            Модель управляемости и потенциала рентабельности
+          </h2>
+          <p class="text-sm sm:text-base text-sky-100/85 mt-2 leading-relaxed">
+            Задайте базовые параметры вашей компании. Модель консервативно оценит потенциал прироста чистой прибыли с учетом специфики вашей отрасли, текущего лага отчетности и весов ключевых зон потерь управляемости.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left Column: Client Inputs -->
+          <div class="lg:col-span-7 bg-navy-850 rounded-2xl border border-navy-700 shadow-xl p-5 sm:p-8 space-y-8">
+
+            <!-- 1. Annual Revenue -->
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-end justify-between gap-2">
+                <div>
+                  <label for="revenueNumberInput" class="block text-sm font-semibold text-gold-300">
+                    1. Годовая выручка компании
+                  </label>
+                  <p class="text-xs text-sky-200/80 mt-0.5">Диапазон модели: от <span class="text-emerald-400 font-medium tabular-nums">50 млн ₽</span> до <span class="text-emerald-400 font-medium tabular-nums">3 млрд ₽</span> в год</p>
+                </div>
+                <div class="flex items-center gap-2 bg-navy-950 border border-emerald-500/45 rounded-xl px-3 py-1.5 focus-within:border-gold-400 focus-within:ring-1 focus-within:ring-gold-400">
+                  <input
+                    id="revenueNumberInput"
+                    type="number"
+                    min="50"
+                    max="3000"
+                    step="10"
+                    value="450"
+                    class="w-20 text-right font-bold text-base text-emerald-400 bg-transparent focus:outline-none tabular-nums"
+                  />
+                  <span class="text-xs font-medium text-sky-200">млн ₽/год</span>
+                </div>
+              </div>
+
+              <input
+                id="revenueSlider"
+                type="range"
+                min="50"
+                max="3000"
+                step="10"
+                value="450"
+                class="exec-slider w-full"
+              />
+
+              <div class="flex items-center justify-between text-[11px] text-emerald-300/85 font-medium tabular-nums">
+                <span>50 млн ₽</span>
+                <span>750 млн ₽</span>
+                <span>1,5 млрд ₽</span>
+                <span>3 млрд ₽</span>
+              </div>
+
+              <!-- Quick Revenue Presets -->
+              <div class="no-print flex flex-wrap gap-2 pt-1">
+                <button type="button" data-rev-preset="150" class="rev-preset-btn px-2.5 py-1 text-xs font-medium rounded-lg border border-navy-600 text-sky-200 hover:border-gold-400 transition-colors">150 млн ₽</button>
+                <button type="button" data-rev-preset="450" class="rev-preset-btn px-2.5 py-1 text-xs font-medium rounded-lg border border-navy-600 text-sky-200 hover:border-gold-400 transition-colors">450 млн ₽</button>
+                <button type="button" data-rev-preset="1200" class="rev-preset-btn px-2.5 py-1 text-xs font-medium rounded-lg border border-navy-600 text-sky-200 hover:border-gold-400 transition-colors">1,2 млрд ₽</button>
+                <button type="button" data-rev-preset="2500" class="rev-preset-btn px-2.5 py-1 text-xs font-medium rounded-lg border border-navy-600 text-sky-200 hover:border-gold-400 transition-colors">2,5 млрд ₽</button>
+              </div>
+            </div>
+
+            <hr class="border-navy-700" />
+
+            <!-- 2. Industry Selector -->
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <label class="block text-sm font-semibold text-gold-300">
+                  2. Отрасль деятельности
+                </label>
+                <span class="text-[11px] text-sky-300/80">Влияет на отраслевой коэффициент и потолок эффекта</span>
+              </div>
+              <div id="industryGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                <!-- Rendered via JS -->
+              </div>
+            </div>
+
+            <hr class="border-navy-700" />
+
+            <!-- 3. Reporting Lag -->
+            <div class="space-y-3">
+              <div>
+                <label class="block text-sm font-semibold text-gold-300">
+                  3. Текущий лаг управленческой отчетности
+                </label>
+                <p class="text-xs text-sky-200/80 mt-0.5">
+                  На какой день после закрытия месяца вы видите точную чистую прибыль и рентабельность направлений?
+                </p>
+              </div>
+              <div id="lagGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <!-- Rendered via JS -->
+              </div>
+            </div>
+
+            <hr class="border-navy-700" />
+
+            <!-- 4. Control Loss Zones (Multi-select with differentiated weights) -->
+            <div class="space-y-3">
+              <div>
+                <label class="block text-sm font-semibold text-gold-300">
+                  4. Ключевые зоны потерь управляемости
+                </label>
+                <p class="text-xs text-sky-200/80 mt-0.5">
+                  Каждая зона имеет дифференцированный вес в модели. Дорожная карта ниже автоматически расставит под них приоритеты.
+                </p>
+              </div>
+              <div id="issuesList" class="space-y-2">
+                <!-- Rendered via JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Real-Time Executive Dashboard Output -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-4 print-break-inside-avoid">
+            <div class="bg-navy-950 text-white rounded-2xl p-6 sm:p-7 shadow-2xl border border-gold-400/35 space-y-6">
+              <div class="flex items-center justify-between gap-2 border-b border-navy-700 pb-4">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-widest text-gold-300">Аналитическое резюме</p>
+                  <p class="text-xs text-sky-200 mt-0.5" id="calcIndustryBadge">Отрасль: Производство (×1,00)</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-md bg-navy-800 border border-emerald-500/40 text-xs font-semibold text-emerald-400 tabular-nums" id="calcRevenueBadge">
+                  450 млн ₽/год
+                </span>
+              </div>
+
+              <!-- Primary Metric: Annual Economic Effect -->
+              <div>
+                <p class="text-xs text-sky-200/85">Оценочный годовой экономический эффект</p>
+                <div class="flex items-baseline gap-2.5 mt-1">
+                  <span id="outAnnualUpside" class="text-3xl sm:text-4xl font-bold tracking-tight text-emerald-400 tabular-nums">
+                    +7,9 млн ₽
+                  </span>
+                  <span class="text-xs text-sky-300">/ год</span>
+                </div>
+                <p class="text-xs text-sky-100 mt-1.5 tabular-nums">
+                  Ориентир прироста чистой прибыли: <strong id="outMonthlyUpside" class="text-emerald-300">+656 тыс. ₽/мес</strong>
+                </p>
+              </div>
+
+              <!-- Secondary Metrics Grid -->
+              <div class="grid grid-cols-2 gap-3">
+                <div class="p-3.5 rounded-xl bg-navy-850 border border-navy-700">
+                  <p class="text-[11px] text-sky-200/80">Прирост рентабельности</p>
+                  <p id="outMarginDelta" class="text-lg sm:text-xl font-bold text-emerald-400 mt-1 tabular-nums">+1,75 п.п.</p>
+                  <p id="outCapNote" class="text-[11px] text-sky-300/70 mt-0.5 tabular-nums">потолок отрасли: 3,0%</p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-850 border border-navy-700">
+                  <p class="text-[11px] text-sky-200/80">Прогноз ROI (12 мес.)</p>
+                  <p id="outRoi" class="text-lg sm:text-xl font-bold text-emerald-400 mt-1 tabular-nums">185%</p>
+                  <p id="outRoiPkgNote" class="text-[11px] text-sky-300/75 mt-0.5 truncate">к пакету 350 тыс. ₽/мес</p>
+                </div>
+              </div>
+
+              <!-- Reporting Speed Shift -->
+              <div class="p-4 rounded-xl bg-navy-900 border border-navy-700 flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Срок закрытия отчетности</p>
+                  <p id="outLagShift" class="text-sm font-semibold text-white mt-1">С 10–20 дней → до 3–5 рабочих дней</p>
+                </div>
+                <div class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center shrink-0 text-emerald-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Industry Insight -->
+              <div class="text-xs text-sky-100/90 leading-relaxed bg-navy-850/90 rounded-xl p-3.5 border border-navy-700">
+                <span class="font-semibold text-gold-300">Фокус в вашей отрасли:</span>
+                <span id="outIndustryFocus">Контроль себестоимости, загрузка мощностей, оборачиваемость сырья и незавершенного производства.</span>
+              </div>
+
+              <!-- Methodology Disclosure -->
+              <div class="pt-1 border-t border-navy-700">
+                <button
+                  type="button"
+                  id="toggleMethodologyBtn"
+                  class="no-print w-full flex items-center justify-between text-xs text-sky-300 hover:text-gold-300 transition-colors py-1"
+                >
+                  <span class="flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Подробная формула и допущения расчета
+                  </span>
+                  <svg id="methodologyChevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="methodologyBody" class="hidden mt-2.5 text-[11px] text-sky-200/85 leading-relaxed space-y-2">
+                  <!-- Dynamically populated with live formula breakdown -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Visible Industry Coefficient Footnote directly below calculator summary -->
+            <div class="rounded-xl bg-navy-850/95 border border-gold-400/30 px-4 py-3.5 flex items-start gap-3">
+              <div class="w-7 h-7 rounded-lg bg-gold-400/15 border border-gold-400/40 text-gold-300 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="text-xs text-sky-100/90 leading-relaxed" id="industryCoeffFootnote">
+                <!-- Populated dynamically via JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 3: 90-DAY IMPLEMENTATION ROADMAP & LIVE DEMO DASHBOARD       -->
+    <!-- =================================================================== -->
+    <section id="roadmap" class="py-14 sm:py-20 bg-navy-950 border-b border-navy-700/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 2 • Архитектура внедрения</p>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+              Дорожная карта автоматизации на 90 дней
+            </h2>
+            <p class="text-sm sm:text-base text-sky-100/85 mt-2">
+              Поэтапный переход от разрозненных таблиц к единому контуру управленческих решений. Выделенные теги адаптированы под выбранные вами задачи.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 text-xs text-sky-200 bg-navy-850 border border-gold-400/35 px-3 py-2 rounded-lg shrink-0">
+            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+            <span>Подсвечены приоритеты под ваш запрос</span>
+          </div>
+        </div>
+
+        <!-- 3-Stage Timeline -->
+        <div id="roadmapGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Dynamically rendered via JS -->
+        </div>
+
+        <!-- Interactive Demo Dashboard Preview -->
+        <div class="bg-navy-900 rounded-2xl border border-navy-700 p-5 sm:p-8 print-break-inside-avoid">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-navy-700">
+            <div>
+              <div class="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-sky-300 mb-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                Интерактивный прототип отчета
+              </div>
+              <h3 class="text-lg sm:text-xl font-semibold text-gold-300">
+                Как выглядят данные собственника после автоматизации
+              </h3>
+              <p class="text-xs sm:text-sm text-sky-200/80 mt-0.5">
+                Демонстрационные показатели масштабированы под вашу выручку (<span id="demoRevLabel" class="font-semibold text-emerald-400 tabular-nums">450 млн ₽/год</span>)
+              </p>
+            </div>
+
+            <!-- Dashboard Tabs -->
+            <div class="no-print flex flex-wrap gap-1.5 bg-navy-950 p-1.5 rounded-xl border border-navy-700 self-start lg:self-auto">
+              <button type="button" data-dash-tab="pnl" class="dash-tab-btn px-3.5 py-2 text-xs font-semibold rounded-lg transition-all">
+                ОПиУ / Маржинальность
+              </button>
+              <button type="button" data-dash-tab="cashflow" class="dash-tab-btn px-3.5 py-2 text-xs font-semibold rounded-lg transition-all">
+                ДДС / Прогноз кассы
+              </button>
+              <button type="button" data-dash-tab="factor" class="dash-tab-btn px-3.5 py-2 text-xs font-semibold rounded-lg transition-all">
+                Факторный анализ прибыли
+              </button>
+            </div>
+          </div>
+
+          <!-- Dashboard Body (Rendered dynamically by JS) -->
+          <div id="demoDashboardContent" class="pt-6">
+            <!-- Dynamic visualization -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 4: ROLE MATRIX (CHIEF ACCOUNTANT VS PRIVATE CFO)             -->
+    <!-- =================================================================== -->
+    <section id="roles" class="py-14 sm:py-20 bg-navy-900 border-b border-navy-700/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 3 • Разграничение зон ответственности</p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+            Главный бухгалтер vs Частный CFO
+          </h2>
+          <p class="text-sm sm:text-base text-sky-100/85 mt-2">
+            Бухгалтерия корректно фиксирует прошлое для налоговых органов. Частный CFO и автоматизированный управленческий учет формируют данные для прибыльных решений на опережение. Выберите практическую ситуацию:
+          </p>
+        </div>
+
+        <!-- 6 Scenario Selector Tabs (3 x 2 grid on desktop) -->
+        <div id="roleTabsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Side-by-side Comparison Card -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 print-break-inside-avoid">
+          <!-- Chief Accountant Column -->
+          <div class="bg-navy-850 rounded-2xl border border-navy-700 p-6 sm:p-7 space-y-4">
+            <div class="flex items-center justify-between border-b border-navy-700 pb-4">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-300/80">Учет постфактум</span>
+                <h3 class="text-lg font-semibold text-white mt-0.5">Подход бухгалтерии</h3>
+              </div>
+              <span class="w-10 h-10 rounded-xl bg-navy-900 border border-navy-700 text-sky-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </span>
+            </div>
+            <p id="roleAccSummary" class="text-sm text-sky-100/90 leading-relaxed"></p>
+            <div class="p-3.5 rounded-xl bg-navy-950/75 border border-gold-400/25">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-gold-300 mb-1">Управленческий риск</p>
+              <p id="roleAccRisk" class="text-xs text-sky-100/85 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Private CFO Column -->
+          <div class="bg-navy-950 text-white rounded-2xl border border-gold-400/45 p-6 sm:p-7 space-y-4 shadow-xl">
+            <div class="flex items-center justify-between border-b border-navy-700 pb-4">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-400">Предиктивное управление</span>
+                <h3 class="text-lg font-semibold text-gold-300 mt-0.5">Подход частного CFO</h3>
+              </div>
+              <span class="w-10 h-10 rounded-xl bg-gold-400/15 border border-gold-400/40 text-gold-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
+              </span>
+            </div>
+            <p id="roleCfoSummary" class="text-sm text-sky-50 leading-relaxed"></p>
+            <div class="p-3.5 rounded-xl bg-emerald-950/55 border border-emerald-500/35">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-emerald-400 mb-1">Результат для собственника</p>
+              <p id="roleCfoImpact" class="text-xs text-sky-50 leading-relaxed"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 5: 12-MONTH COST OF OWNERSHIP COMPARISON                     -->
+    <!-- =================================================================== -->
+    <section id="economy" class="py-14 sm:py-20 bg-navy-950 border-b border-navy-700/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 4 • Экономика владения (12 месяцев)</p>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+              Сравнение затрат на финансовую функцию
+            </h2>
+            <p class="text-sm sm:text-base text-sky-100/85 mt-2">
+              Расчет автоматически адаптирован под масштаб выручки <strong id="econRevSpan" class="text-emerald-400 tabular-nums">450 млн ₽/год</strong> и выбранный формат сопровождения.
+            </p>
+          </div>
+          <!-- Direct Savings Callout -->
+          <div class="bg-emerald-950/60 border border-emerald-500/45 rounded-2xl px-5 py-4 flex items-center gap-4 shrink-0">
+            <div>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-sky-200">Прямая экономия бюджета за год</p>
+              <p id="econAnnualSavings" class="text-2xl sm:text-3xl font-bold text-emerald-400 tabular-nums mt-0.5">0 ₽</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Comparison Cards + Visual Bar Chart -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+          <!-- Cards -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <!-- 1. In-house CFO -->
+            <div class="rounded-2xl border border-navy-700 bg-navy-850 p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <p class="text-xs font-semibold text-gold-300 uppercase tracking-wider">Штатный CFO</p>
+                <p id="econInhouseTotal" class="text-xl font-bold text-emerald-400 mt-2 tabular-nums">0 ₽</p>
+                <p class="text-[11px] text-sky-300/75 mt-0.5">за 12 месяцев</p>
+              </div>
+              <ul class="text-xs text-sky-100/85 space-y-2 border-t border-navy-700 pt-3">
+                <li class="flex justify-between gap-2">
+                  <span>Оклад net:</span>
+                  <strong id="econInhouseNet" class="tabular-nums text-emerald-300">0 ₽/мес</strong>
+                </li>
+                <li class="flex justify-between gap-2">
+                  <span>Налоги на ФОТ (43%):</span>
+                  <strong id="econInhouseTax" class="tabular-nums text-emerald-300">0 ₽/год</strong>
+                </li>
+                <li class="flex justify-between gap-2">
+                  <span>Подбор и онбординг:</span>
+                  <strong id="econInhouseHire" class="tabular-nums text-emerald-300">0 ₽</strong>
+                </li>
+                <li class="text-[11px] text-sky-300/75 pt-1">Выход на результат: 2–4 месяца</li>
+              </ul>
+            </div>
+
+            <!-- 2. Owner DIY -->
+            <div class="rounded-2xl border border-navy-700 bg-navy-850 p-5 flex flex-col justify-between space-y-4">
+              <div>
+                <p class="text-xs font-semibold text-gold-300 uppercase tracking-wider">Самостоятельно</p>
+                <p id="econDiyTotal" class="text-xl font-bold text-white mt-2 tabular-nums">Скрытые потери</p>
+                <p class="text-[11px] text-sky-300/75 mt-0.5">оценка за 12 месяцев</p>
+              </div>
+              <ul class="text-xs text-sky-100/85 space-y-2 border-t border-navy-700 pt-3">
+                <li>• <span class="text-emerald-300 font-semibold tabular-nums">25–40</span> часов/мес времени собственника на свод таблиц</li>
+                <li>• Упущенная маржа из-за запаздывающих решений</li>
+                <li>• Отсутствие системной финмодели и платежного календаря</li>
+              </ul>
+            </div>
+
+            <!-- 3. Outsourced Private CFO -->
+            <div class="rounded-2xl border-2 border-gold-400 bg-navy-900 text-white p-5 flex flex-col justify-between space-y-4 shadow-xl">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded bg-gold-400/20 border border-gold-400/40 text-gold-300 text-[10px] font-semibold uppercase tracking-wider mb-1">
+                  Оптимально
+                </span>
+                <p class="text-xs font-semibold text-gold-300 uppercase tracking-wider">Частный CFO</p>
+                <p id="econOutsourceTotal" class="text-xl font-bold text-emerald-400 mt-1.5 tabular-nums">0 ₽</p>
+                <p class="text-[11px] text-sky-200 mt-0.5">за 12 месяцев (<span id="econOutsourcePkg" class="text-emerald-300 font-medium">пакет</span>)</p>
+              </div>
+              <ul class="text-xs text-sky-100 space-y-2 border-t border-navy-700 pt-3">
+                <li class="flex justify-between gap-2">
+                  <span>Налоги на ФОТ:</span>
+                  <strong class="text-emerald-400">0 ₽ (ИП/ГПХ)</strong>
+                </li>
+                <li class="flex justify-between gap-2">
+                  <span>Подбор и простой:</span>
+                  <strong class="text-emerald-400">0 ₽</strong>
+                </li>
+                <li class="text-[11px] text-sky-200 pt-1">Первые инструменты контроля — за <span class="text-emerald-400 font-semibold">14 дней</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Visual Bar Comparison -->
+          <div class="lg:col-span-5 rounded-2xl border border-navy-700 bg-navy-850 p-6 flex flex-col justify-between space-y-6 print-break-inside-avoid">
+            <div>
+              <h3 class="text-sm font-semibold text-gold-300">Визуальное сравнение годового бюджета</h3>
+              <p class="text-xs text-sky-200/80 mt-0.5">С учетом налогов на ФОТ и стоимости подбора штатного директора</p>
+            </div>
+
+            <div class="space-y-5">
+              <!-- Bar 1: In-house -->
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-sky-100">Штатный CFO (ФОТ + налоги + подбор)</span>
+                  <span id="barInhouseVal" class="font-bold text-emerald-300 tabular-nums">0 млн ₽</span>
+                </div>
+                <div class="w-full h-4 bg-navy-950 rounded-full overflow-hidden border border-navy-700">
+                  <div id="barInhouseFill" class="h-full bg-sky-400/70 rounded-full transition-all duration-500" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <!-- Bar 2: Outsourced -->
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-gold-300 font-semibold">Частный CFO (выбранный пакет)</span>
+                  <span id="barOutsourceVal" class="font-bold text-emerald-400 tabular-nums">0 млн ₽</span>
+                </div>
+                <div class="w-full h-4 bg-navy-950 rounded-full overflow-hidden border border-navy-700">
+                  <div id="barOutsourceFill" class="h-full bg-gold-400 rounded-full transition-all duration-500" style="width: 45%"></div>
+                </div>
+              </div>
+
+              <!-- Bar 3: Estimated Profit Upside -->
+              <div class="space-y-1.5 pt-2 border-t border-navy-700">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-white font-semibold">Прогнозируемый прирост прибыли</span>
+                  <span id="barUpsideVal" class="font-bold text-emerald-400 tabular-nums">+0 млн ₽</span>
+                </div>
+                <div class="w-full h-4 bg-navy-950 rounded-full overflow-hidden border border-emerald-500/35">
+                  <div id="barUpsideFill" class="h-full bg-emerald-400 rounded-full transition-all duration-500" style="width: 85%"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-sky-200/80 leading-relaxed">
+              При переходе на формат частного CFO вы получаете уровень компетенций директора крупного бизнеса без налоговой нагрузки на ФОТ и рисков долгого найма.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 6: SECURITY PROTOCOL, PACKAGES & CONVERSION (CTA)            -->
+    <!-- =================================================================== -->
+    <section id="packages" class="py-14 sm:py-20 bg-navy-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- 6.1. Security & Confidentiality Protocol -->
+        <div class="space-y-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 5 • Безопасность и стандарты</p>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+              Протокол конфиденциальности и личной ответственности
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 print-break-inside-avoid">
+            <div class="bg-navy-850 rounded-2xl border border-navy-700 p-5 space-y-2.5">
+              <div class="w-9 h-9 rounded-lg bg-navy-950 border border-gold-400/35 text-gold-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+              </div>
+              <h3 class="text-sm font-semibold text-gold-300">Юридическая защита (NDA)</h3>
+              <p class="text-xs text-sky-100/85 leading-relaxed">
+                Строгое соглашение о неразглашении коммерческой тайны подписывается до получения любого доступа к цифрам.
+              </p>
+            </div>
+
+            <div class="bg-navy-850 rounded-2xl border border-navy-700 p-5 space-y-2.5">
+              <div class="w-9 h-9 rounded-lg bg-navy-950 border border-gold-400/35 text-gold-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+              </div>
+              <h3 class="text-sm font-semibold text-gold-300">Доступ строго Read-Only</h3>
+              <p class="text-xs text-sky-100/85 leading-relaxed">
+                Работа с банками и учетными системами ведется только в режиме просмотра. Право подписи и платежей остается исключительно у вас.
+              </p>
+            </div>
+
+            <div class="bg-navy-850 rounded-2xl border border-navy-700 p-5 space-y-2.5">
+              <div class="w-9 h-9 rounded-lg bg-navy-950 border border-gold-400/35 text-gold-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+              </div>
+              <h3 class="text-sm font-semibold text-gold-300">Решения в вашем контуре</h3>
+              <p class="text-xs text-sky-100/85 leading-relaxed">
+                Вся архитектура автоматизации, дашборды, финансовые модели и регламенты разворачиваются на вашей стороне и принадлежат компании.
+              </p>
+            </div>
+
+            <div class="bg-navy-850 rounded-2xl border border-navy-700 p-5 space-y-2.5">
+              <div class="w-9 h-9 rounded-lg bg-navy-950 border border-gold-400/35 text-gold-300 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+              </div>
+              <h3 class="text-sm font-semibold text-gold-300">Прямая работа с CFO</h3>
+              <p class="text-xs text-sky-100/85 leading-relaxed">
+                Проект лично ведет Афанасьева Евгения Васильевна — без потокового конвейера и передачи вашей отчетности младшим специалистам.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.2. Packages Configurator -->
+        <div class="space-y-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-2">Шаг 6 • Форматы сотрудничества</p>
+              <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-gold-300">
+                Выберите оптимальный пакет сопровождения
+              </h2>
+              <p class="text-sm sm:text-base text-sky-100/85 mt-2">
+                Система автоматически рекомендует формат под масштаб вашей выручки. Кликните на любой пакет, чтобы пересчитать ROI и зафиксировать его в резюме.
+              </p>
+            </div>
+          </div>
+
+          <div id="packagesGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Dynamically rendered via JS -->
+          </div>
+        </div>
+
+        <!-- 6.3. Final Conversion Block (CTA) with Personal Brand Photo (2 Columns) -->
+        <div id="cta-section" class="bg-navy-950 text-white rounded-3xl overflow-hidden shadow-2xl border border-gold-400/40 print-break-inside-avoid">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+
+            <!-- Left Column: CFO Personal Appeal, Channel 1 Buttons & Auxiliary Actions -->
+            <div class="lg:col-span-6 p-6 sm:p-10 flex flex-col justify-between space-y-8 border-b lg:border-b-0 lg:border-r border-navy-700">
+              <div class="space-y-6">
+                <!-- Profile Mini-Card -->
+                <div class="flex items-center gap-4">
+                  <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-gold-400/70 shrink-0 bg-navy-800">
+                    <img
+                      id="ctaCfoPhoto"
+                      src="./image.png_59fe1ac8.jpg"
+                      alt="Афанасьева Евгения Васильевна"
+                      referrerpolicy="no-referrer"
+                      class="w-full h-full object-cover object-top"
+                      onerror="handlePhotoError(this)"
+                    />
+                  </div>
+                  <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-widest text-sky-300">Прямой контакт CFO</p>
+                    <h3 class="text-lg sm:text-xl font-semibold text-gold-300 leading-snug">
+                      Афанасьева Евгения Васильевна
+                    </h3>
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-1 text-xs">
+                      <a href="tel:+79222489653" class="text-emerald-400 font-semibold hover:text-emerald-300 transition-colors tabular-nums">+7-9222-48-96-53</a>
+                      <a href="https://t.me/FinDir_EVA" target="_blank" rel="noopener noreferrer" class="text-sky-200 hover:text-gold-300 transition-colors">@FinDir_EVA</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <h4 class="text-xl sm:text-2xl font-semibold text-gold-300 leading-snug">
+                    Обсудим план автоматизации учета на 30-минутной рабочей встрече
+                  </h4>
+                  <p class="text-sm text-sky-100/90 leading-relaxed">
+                    Разберем вашу текущую систему отчетности, уточним потенциал роста рентабельности и определим первый шаг на ближайшие 14 дней — без общих презентаций, предметно по вашим цифрам.
+                  </p>
+                </div>
+
+                <!-- Channel 1: Telegram & Email Buttons with Balanced Typography -->
+                <div class="no-print space-y-3">
+                  <p class="text-xs font-medium text-sky-300 uppercase tracking-wider">
+                    Канал 1 • Быстрый переход с готовым расчетом
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a
+                      id="ctaTelegramBtn"
+                      href="https://t.me/FinDir_EVA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center justify-center gap-2.5 min-h-[56px] px-4 py-3 text-[13px] font-semibold leading-snug text-center [text-wrap:balance] bg-gold-400 hover:bg-gold-300 text-navy-950 rounded-xl transition-colors shadow-sm"
+                    >
+                      <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                      </svg>
+                      <span>Написать в Telegram</span>
+                    </a>
+                    <a
+                      id="ctaEmailBtn"
+                      href="mailto:"
+                      class="inline-flex items-center justify-center gap-2.5 min-h-[56px] px-4 py-3 text-[13px] font-semibold leading-snug text-center [text-wrap:balance] bg-navy-800 hover:bg-navy-700 text-sky-50 border border-navy-600 rounded-xl transition-colors"
+                    >
+                      <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                      </svg>
+                      <span>Написать по электронной почте</span>
+                    </a>
+                  </div>
+
+                  <!-- Live Preview of Pre-filled Message -->
+                  <div class="rounded-xl bg-navy-900 border border-navy-700 p-3.5">
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                      <span class="text-[11px] font-medium text-sky-300/80">Предпросмотр сообщения с вашим расчетом:</span>
+                      <button type="button" id="copySummaryTextBtn" class="text-[11px] font-medium text-gold-300 hover:text-gold-200 transition-colors">
+                        Копировать текст
+                      </button>
+                    </div>
+                    <pre id="messengerPreviewText" class="text-[11px] text-sky-100/90 font-sans whitespace-pre-wrap leading-relaxed max-h-32 overflow-y-auto"></pre>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Auxiliary Actions for Internal Approval -->
+              <div class="no-print pt-5 border-t border-navy-700 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  id="ctaPrintBtn"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-medium text-sky-100 bg-navy-850 hover:bg-navy-800 border border-navy-600 rounded-xl transition-colors"
+                >
+                  <svg class="w-4 h-4 text-gold-300" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                  </svg>
+                  <span>Скачать расчет в PDF</span>
+                </button>
+                <button
+                  type="button"
+                  id="copyShareLinkBtn"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-medium text-sky-100 bg-navy-850 hover:bg-navy-800 border border-navy-600 rounded-xl transition-colors"
+                >
+                  <svg class="w-4 h-4 text-gold-300" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                  </svg>
+                  <span>Скопировать ссылку с моими параметрами</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Column: Channel 2 — CRM Lead Form -->
+            <div class="lg:col-span-6 p-6 sm:p-10 bg-navy-900/70 flex flex-col justify-between">
+              <div class="space-y-5">
+                <div>
+                  <p class="text-xs font-medium text-sky-300 uppercase tracking-wider">
+                    Канал 2 • Заявка с передачей контекста в CRM
+                  </p>
+                  <h4 class="text-lg font-semibold text-gold-300 mt-1">
+                    Запросить 30-минутный разбор системы учета
+                  </h4>
+                  <p class="text-xs text-sky-200/80 mt-1">
+                    Все параметры вашего расчета прикрепятся к заявке автоматически — вам не придется повторять цифры.
+                  </p>
+                </div>
+
+                <form id="crmLeadForm" class="no-print space-y-4">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="leadName" class="block text-xs font-medium text-sky-200 mb-1.5">Ваше имя *</label>
+                      <input
+                        id="leadName"
+                        name="name"
+                        type="text"
+                        required
+                        placeholder="Например, Андрей"
+                        class="w-full px-3.5 py-2.5 text-sm bg-navy-950 border border-navy-600 rounded-xl text-white placeholder-sky-300/40 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400"
+                      />
+                    </div>
+                    <div>
+                      <label for="leadContact" class="block text-xs font-medium text-sky-200 mb-1.5">Телефон или Telegram *</label>
+                      <input
+                        id="leadContact"
+                        name="contact"
+                        type="text"
+                        required
+                        placeholder="+7 (999) 000-00-00 / @username"
+                        class="w-full px-3.5 py-2.5 text-sm bg-navy-950 border border-navy-600 rounded-xl text-white placeholder-sky-300/40 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="leadCompany" class="block text-xs font-medium text-sky-200 mb-1.5">Компания</label>
+                      <input
+                        id="leadCompany"
+                        name="company"
+                        type="text"
+                        placeholder="Название компании (опционально)"
+                        class="w-full px-3.5 py-2.5 text-sm bg-navy-950 border border-navy-600 rounded-xl text-white placeholder-sky-300/40 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400"
+                      />
+                    </div>
+                    <div>
+                      <label for="leadChannel" class="block text-xs font-medium text-sky-200 mb-1.5">Удобный способ связи</label>
+                      <select
+                        id="leadChannel"
+                        name="channel"
+                        class="w-full px-3.5 py-2.5 text-sm bg-navy-950 border border-navy-600 rounded-xl text-white focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400"
+                      >
+                        <option value="Telegram">Telegram</option>
+                        <option value="Электронная почта">Электронная почта</option>
+                        <option value="Телефонный звонок">Телефонный звонок</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="leadComment" class="block text-xs font-medium text-sky-200 mb-1.5">Комментарий или приоритетный вопрос</label>
+                    <textarea
+                      id="leadComment"
+                      name="comment"
+                      rows="2"
+                      placeholder="Например: хотим сократить закрытие месяца в 1С и настроить платежный календарь"
+                      class="w-full px-3.5 py-2.5 text-sm bg-navy-950 border border-navy-600 rounded-xl text-white placeholder-sky-300/40 focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 resize-none"
+                    ></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    id="crmSubmitBtn"
+                    class="w-full py-3.5 px-5 text-sm font-semibold text-navy-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl transition-colors shadow-sm flex items-center justify-center gap-2"
+                  >
+                    <span>Запросить 30-минутный разбор системы учета</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </button>
+
+                  <p class="text-[11px] text-sky-300/70 text-center">
+                    Конфиденциально. Отправляя заявку, вы соглашаетесь на обратную связь по вашему расчету.
+                  </p>
+                </form>
+
+                <!-- Submission Success Panel (hidden by default) -->
+                <div id="crmSuccessPanel" class="hidden rounded-2xl bg-emerald-950/60 border border-emerald-500/40 p-5 space-y-3">
+                  <div class="flex items-center gap-2.5 text-emerald-400 font-semibold text-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>Заявка и расчет успешно сформированы</span>
+                  </div>
+                  <p class="text-xs text-sky-100 leading-relaxed" id="crmSuccessMessage">
+                    Евгения Васильевна свяжется с вами в ближайшее рабочее время с готовым планом разбора.
+                  </p>
+                  <details class="text-[11px] text-sky-300">
+                    <summary class="cursor-pointer hover:text-gold-300">Показать JSON-пакет для CRM Webhook</summary>
+                    <pre id="crmPayloadPreview" class="mt-2 p-3 rounded-lg bg-navy-950 text-emerald-300 overflow-x-auto text-[10px] leading-relaxed border border-navy-700"></pre>
+                  </details>
+                  <button type="button" id="crmResetBtn" class="text-xs font-medium text-gold-300 hover:text-gold-200 underline">
+                    Отправить еще одну заявку
+                  </button>
+                </div>
+
+                <!-- Print-only Contact Summary -->
+                <div class="hidden print-only pt-4 border-t border-navy-700 text-xs text-sky-100 space-y-1">
+                  <p><strong>Прямой телефон:</strong> <span class="text-emerald-400">+7-9222-48-96-53</span></p>
+                  <p><strong>Telegram:</strong> https://t.me/FinDir_EVA</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy-950 border-t border-navy-700/80 py-8 pb-24 sm:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sky-200/80">
+      <div>
+        <strong class="text-gold-300">Афанасьева Евгения Васильевна</strong> • Частный финансовый директор (CFO)
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+79222489653" class="text-emerald-400 font-semibold hover:text-emerald-300 tabular-nums">+7-9222-48-96-53</a>
+        <span class="text-navy-600">•</span>
+        <a href="https://t.me/FinDir_EVA" target="_blank" rel="noopener noreferrer" class="hover:text-gold-300">t.me/FinDir_EVA</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CFO SALES TOOL MODAL (URL Personalization Builder)                    -->
+  <!-- ===================================================================== -->
+  <div id="builderModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/80 backdrop-blur-sm">
+    <div class="bg-navy-900 rounded-2xl max-w-lg w-full shadow-2xl border border-navy-600 overflow-hidden">
+      <div class="px-6 py-4 bg-navy-950 border-b border-navy-700 text-white flex items-center justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-sky-300 font-semibold">Инструмент CFO</p>
+          <h3 class="text-base font-semibold text-gold-300">Персонализация КП под клиента</h3>
+        </div>
+        <button type="button" id="closeBuilderBtn" class="p-1.5 rounded-lg text-sky-300 hover:text-white hover:bg-navy-800 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4">
+        <p class="text-xs text-sky-100/85 leading-relaxed">
+          Укажите название компании клиента — заголовок КП обновится мгновенно, а ссылка сохранит все текущие параметры калькулятора для отправки ЛПР.
+        </p>
+
+        <div>
+          <label for="builderCompanyInput" class="block text-xs font-semibold text-gold-300 mb-1">Название компании клиента</label>
+          <input
+            id="builderCompanyInput"
+            type="text"
+            placeholder="Например, ООО «Вектор Логистика»"
+            class="w-full px-3.5 py-2.5 text-sm bg-navy-950 text-white placeholder-sky-300/40 border border-navy-600 rounded-xl focus:outline-none focus:border-gold-400"
+          />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="builderRevInput" class="block text-xs font-semibold text-gold-300 mb-1">Выручка (млн ₽/год)</label>
+            <input
+              id="builderRevInput"
+              type="number"
+              min="50"
+              max="3000"
+              step="10"
+              class="w-full px-3.5 py-2.5 text-sm bg-navy-950 text-emerald-400 font-semibold border border-navy-600 rounded-xl focus:outline-none focus:border-gold-400 tabular-nums"
+            />
+          </div>
+          <div>
+            <label for="builderPkgSelect" class="block text-xs font-semibold text-gold-300 mb-1">Целевой пакет</label>
+            <select
+              id="builderPkgSelect"
+              class="w-full px-3.5 py-2.5 text-sm bg-navy-950 text-white border border-navy-600 rounded-xl focus:outline-none focus:border-gold-400"
+            >
+              <option value="1">150 000 ₽/мес</option>
+              <option value="2">350 000 ₽/мес</option>
+              <option value="3">450 000 ₽/мес</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Generated Link Preview -->
+        <div class="space-y-1.5">
+          <label class="block text-xs font-semibold text-gold-300">Готовая персональная ссылка</label>
+          <div class="flex gap-2">
+            <input
+              id="builderGeneratedUrl"
+              type="text"
+              readonly
+              class="w-full px-3 py-2 text-xs bg-navy-950 border border-navy-700 rounded-xl text-sky-200 font-mono"
+            />
+            <button
+              type="button"
+              id="builderCopyUrlBtn"
+              class="px-4 py-2 text-xs font-semibold bg-gold-400 hover:bg-gold-300 text-navy-950 rounded-xl shrink-0 transition-colors"
+            >
+              Копировать
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOM TOAST NOTIFICATION (Replaces alert/confirm)                    -->
+  <!-- ===================================================================== -->
+  <div
+    id="toastContainer"
+    class="no-print fixed top-20 right-4 z-50 transform translate-x-[120%] transition-transform duration-300 bg-navy-950 text-sky-50 px-4 py-3 rounded-xl shadow-2xl border border-emerald-400/50 flex items-center gap-2.5 max-w-sm"
+  >
+    <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+    <span id="toastText" class="text-xs font-medium leading-snug">Готово</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC & CONFIGURATION                                     -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * 1. CENTRALIZED CONFIGURATION (Prices, Formulas, Scenarios & CRM)
+     * =========================================================================
+     */
+    const CONFIG = {
+      cfo: {
+        fullName: 'Афанасьева Евгения Васильевна',
+        shortName: 'Афанасьева Е.В.',
+        phoneDisplay: '+7-9222-48-96-53',
+        email: '', // Укажите ваш рабочий email, например 'cfo@company.ru'
+        telegramUsername: 'FinDir_EVA',
+        defaultPinterestPinId: '233835405657638026',
+        defaultPhotoPath: './image.png_59fe1ac8.jpg',
+        fallbackPhotoUrl: 'https://placehold.co/600x680/0e1b36/f4d378?text=CFO%0A%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B0+%D0%95.%D0%92.',
+      },
+
+      // Set your real Bitrix24 / amoCRM / Make / Telegram Bot Webhook URL here.
+      crmWebhookUrl: '',
+
+      // Conservative mathematical parameters
+      math: {
+        minRevenueMln: 50,
+        maxRevenueMln: 3000,
+        payrollTaxMultiplier: 1.43,
+        hiringMonthsEquivalent: 1.5, // Recruiting + onboarding cost
+      },
+
+      // Industries with tailored margin benchmarks, industry multipliers (kInd) and individual caps (maxCap)
+      industries: [
+        {
+          id: 'prod',
+          label: 'Производство',
+          baseNetMargin: 0.11,
+          kInd: 1.00,
+          maxCap: 0.030, // 3.0% ceiling
+          coeffNote: 'Эталонный баланс затрат: экономия за счет контроля себестоимости, закупок сырья, НЗП и загрузки мощностей.',
+          focus: 'Контроль производственной себестоимости, загрузка мощностей, оборачиваемость сырья и незавершенного производства.',
+          lines: [
+            { name: 'Серийная продукция', share: 0.56, margin: 0.24 },
+            { name: 'Индивидуальные заказы', share: 0.28, margin: 0.31 },
+            { name: 'Сопутствующий сервис', share: 0.16, margin: 0.14 },
+          ],
+        },
+        {
+          id: 'wholesale',
+          label: 'Опт / Дистрибуция',
+          baseNetMargin: 0.07,
+          kInd: 0.70,
+          maxCap: 0.020, // 2.0% ceiling
+          coeffNote: 'Учтена высокая доля закупочной стоимости товара (75–85% выручки): эффект достигается через оборачиваемость, дебиторку и матрицу SKU.',
+          focus: 'Управление дебиторской задолженностью, маржинальность по товарным матрицам, оборачиваемость склада и условия отсрочек.',
+          lines: [
+            { name: 'Федеральные сети', share: 0.48, margin: 0.16 },
+            { name: 'Региональный опт', share: 0.34, margin: 0.22 },
+            { name: 'Прямые контракты', share: 0.18, margin: 0.27 },
+          ],
+        },
+        {
+          id: 'ecom',
+          label: 'E-commerce / Ритейл',
+          baseNetMargin: 0.09,
+          kInd: 0.85,
+          maxCap: 0.025, // 2.5% ceiling
+          coeffNote: 'Учтена узкая торговая маржа с высоким потенциалом возврата потерь в комиссиях площадок, логистике, возвратах и неликвиде.',
+          focus: 'Точная юнит-экономика по SKU и площадкам, контроль комиссий и логистики, предотвращение заморозки капитала в неликвиде.',
+          lines: [
+            { name: 'Маркетплейсы', share: 0.54, margin: 0.19 },
+            { name: 'Собственный e-com', share: 0.30, margin: 0.29 },
+            { name: 'Офлайн-точки', share: 0.16, margin: 0.21 },
+          ],
+        },
+        {
+          id: 'services',
+          label: 'Услуги / B2B',
+          baseNetMargin: 0.16,
+          kInd: 1.15,
+          maxCap: 0.035, // 3.5% ceiling
+          coeffNote: 'Высокая доля управляемого ФОТ и постоянных расходов: контроль проектной маржи и загрузки команды напрямую повышает чистую прибыль.',
+          focus: 'Рентабельность по проектам и клиентам, загрузка ключевого персонала, контроль ФОТ и кассового планирования по этапам.',
+          lines: [
+            { name: 'Регулярное сопровождение', share: 0.52, margin: 0.34 },
+            { name: 'Проектные внедрения', share: 0.33, margin: 0.26 },
+            { name: 'Консалтинг и аудит', share: 0.15, margin: 0.41 },
+          ],
+        },
+        {
+          id: 'build',
+          label: 'Строительство',
+          baseNetMargin: 0.10,
+          kInd: 1.05,
+          maxCap: 0.032, // 3.2% ceiling
+          coeffNote: 'Проектная специфика: пообъектный план-факт, контроль сметного перерасхода материалов и субподрядов дают повышенный возврат маржи.',
+          focus: 'Пообъектный бюджет (план/факт), контроль сметной маржи, график финансирования субподрядчиков и защита от кассовых разрывов.',
+          lines: [
+            { name: 'Генподрядные объекты', share: 0.58, margin: 0.18 },
+            { name: 'Спецработы и монтаж', share: 0.27, margin: 0.25 },
+            { name: 'Проектирование', share: 0.15, margin: 0.32 },
+          ],
+        },
+        {
+          id: 'it',
+          label: 'IT / Разработка',
+          baseNetMargin: 0.18,
+          kInd: 1.20,
+          maxCap: 0.036, // 3.6% ceiling
+          coeffNote: 'Наивысшая базовая маржа: устранение простоев команд (bench), недооценки часов и ненормированного OpEx дает максимальный запас роста.',
+          focus: 'Экономика команд и часов (utilization), SaaS/подписочные метрики (LTV/CAC), R&D бюджетирование и налоговая эффективность.',
+          lines: [
+            { name: 'Подписки и лицензии', share: 0.46, margin: 0.48 },
+            { name: 'Заказная разработка', share: 0.39, margin: 0.27 },
+            { name: 'Техподдержка SLA', share: 0.15, margin: 0.35 },
+          ],
+        },
+      ],
+
+      // Reporting lag presets
+      lags: [
+        {
+          id: 'fast',
+          label: 'До 5-го числа',
+          sublabel: 'Высокая оперативность',
+          kLag: 0.005,
+          shiftText: 'Сохранение срока 3–5 дней + углубление аналитики',
+        },
+        {
+          id: 'medium',
+          label: '10–20-е число',
+          sublabel: 'Средний лаг решений',
+          kLag: 0.012,
+          shiftText: 'С 10–20 дней → до 3–5 рабочих дней',
+        },
+        {
+          id: 'slow',
+          label: 'Позже 20-го / нет',
+          sublabel: 'Высокий лаг данных',
+          kLag: 0.018,
+          shiftText: 'С 25+ дней → до 3–5 рабочих дней',
+        },
+      ],
+
+      // Control loss zones with differentiated weights (in revenue share, e.g. 0.0035 = +0.35 p.p.)
+      issues: [
+        {
+          id: 'margin',
+          label: 'Непрозрачная рентабельность по продуктам, проектам или филиалам',
+          tag: 'Юнит-экономика и ОПиУ',
+          weight: 0.0035, // +0.35 p.p.
+          roadmapStage: 3,
+        },
+        {
+          id: 'cashgap',
+          label: 'Непредсказуемость денежного потока и риски кассовых разрывов',
+          tag: 'Платежный календарь и ДДС',
+          weight: 0.0030, // +0.30 p.p.
+          roadmapStage: 1,
+        },
+        {
+          id: 'finmodel',
+          label: 'Отсутствие финансовой модели для просчета решений «до»',
+          tag: 'Сценарная финмодель',
+          weight: 0.0025, // +0.25 p.p.
+          roadmapStage: 3,
+        },
+        {
+          id: 'manual',
+          label: 'Ручной сбор таблиц и расхождение данных между подразделениями',
+          tag: 'Автоматизация 1С/CRM',
+          weight: 0.0020, // +0.20 p.p.
+          roadmapStage: 2,
+        },
+        {
+          id: 'ownerload',
+          label: 'Высокая загрузка собственника операционным контролем финансов',
+          tag: 'Регламенты и финсоветы',
+          weight: 0.0015, // +0.15 p.p.
+          roadmapStage: 1,
+        },
+      ],
+
+      // 3-Stage 90-Day Roadmap Definition
+      roadmapStages: [
+        {
+          stage: 1,
+          period: 'Дни 1–14',
+          title: 'Диагностика и контроль ликвидности',
+          outcome: 'Исключаем кассовые разрывы и фиксируем точки потерь маржи',
+          tasks: [
+            'Экспресс-аудит текущего учета и архитектуры 1С / CRM / банков',
+            'Внедрение платежного календаря и регламента согласования заявок',
+            'Выявление первичных утечек маржинальности и избыточных затрат',
+            'Утверждение целевой архитектуры управленческого учета',
+          ],
+        },
+        {
+          stage: 2,
+          period: 'Дни 15–45',
+          title: 'Автоматизация управленческого учета',
+          outcome: 'Точные 3 отчета (ДДС, ОПиУ, Баланс) готовы к 3–5 числу месяца',
+          tasks: [
+            'Настройка единого справочника статей и центров финансовой ответственности (ЦФО)',
+            'Автоматизация выгрузок из 1С, банков и CRM без ручного копирования',
+            'Запуск управленческого дашборда для собственника и руководителей',
+            'Регламент быстрого закрытия месяца (Fast Close до 5-го рабочего дня)',
+          ],
+        },
+        {
+          stage: 3,
+          period: 'Дни 46–90',
+          title: 'Управление рентабельностью и ростом',
+          outcome: 'Решения принимаются на цифрах до затрат, рентабельность растет системно',
+          tasks: [
+            'Построение динамической финансовой модели («что будет, если...»)',
+            'Внедрение юнит-экономики по продуктам, каналам и филиалам',
+            'Запуск бюджетирования, лимитов затрат и привязки KPI к прибыли',
+            'Проведение регулярных финансовых советов и передача регламентов команде',
+          ],
+        },
+      ],
+
+      // 3-tier pricing architecture (150k - 450k RUB/month)
+      packages: [
+        {
+          id: 1,
+          name: 'Контроль и Архитектура',
+          price: 150000,
+          priceDisplay: '150 000 ₽',
+          revenueRange: 'Выручка до 300 млн ₽/год',
+          minRev: 0,
+          maxRev: 300,
+          involvement: 'Стратегический надзор + 2 рабочие сессии/мес',
+          focus: 'Наведение порядка в платежах, базовый автоматизированный контур ДДС и ОПиУ, регулярный финансовый совет.',
+          features: [
+            'Аудит учета и платежный календарь за 14 дней',
+            'Настройка ДДС и ОПиУ с закрытием до 5-го числа',
+            'Ежемесячный разбор отклонений и маржи с собственником',
+            'Контроль кассовых разрывов и расчетов по дивидендам',
+          ],
+        },
+        {
+          id: 2,
+          name: 'Управление рентабельностью',
+          price: 350000,
+          priceDisplay: '350 000 ₽',
+          revenueRange: 'Выручка 300 млн – 1,2 млрд ₽/год',
+          minRev: 301,
+          maxRev: 1200,
+          involvement: 'Регулярное ведение + еженедельные финсоветы',
+          focus: 'Полная автоматизация 3-х отчетов (ДДС, ОПиУ, Баланс), юнит-экономика направлений, динамическая финансовая модель и KPI.',
+          features: [
+            'Полный автоматизированный контур 3-х отчетов (1С / BI)',
+            'Аналитика рентабельности по продуктам, проектам и филиалам',
+            'Динамическая финмодель («что будет, если...») на 12 мес.',
+            'Управление оборотным капиталом и системой мотивации на KPI',
+          ],
+        },
+        {
+          id: 3,
+          name: 'Стратегический CFO',
+          price: 450000,
+          priceDisplay: '450 000 ₽',
+          revenueRange: 'Выручка 1,2 – 3 млрд ₽/год',
+          minRev: 1201,
+          maxRev: 10000,
+          involvement: 'Приоритетное сопровождение + участие в переговорах',
+          focus: 'Глубокое погружение в группу компаний, консолидация, инвестпроекты, работа с банками и руководство вашей финслужбой.',
+          features: [
+            'Консолидированная управленческая отчетность группы компаний',
+            'Инвестиционное моделирование, M&A и банковское финансирование',
+            'Постановка задач и контроль штатных финансистов / бухгалтерии',
+            'Приоритетная линия связи и участие в ключевых переговорах',
+          ],
+        },
+      ],
+
+      // 6 practical scenarios for Screen 4 (Accountant vs CFO)
+      roleScenarios: [
+        {
+          id: 'dividends',
+          title: 'Вывод дивидендов',
+          shortTitle: 'Вывод дивидендов',
+          accountant: 'Показывает остаток на расчетном счете сегодня и чистую прибыль по РСБУ за прошлый квартал. Не учитывает предстоящие кассовые обязательства, налоги будущего периода и потребность в оборотном капитале.',
+          accountantRisk: 'Высокий риск изъять оборотные средства компании и через 3–4 недели столкнуться с кассовым разрывом.',
+          cfo: 'Рассчитывает безопасный объем дивидендов на основе автоматизированного Управленческого баланса, прогноза ДДС на 12 недель и резервов на рост бизнеса.',
+          cfoImpact: 'Собственник регулярно получает прогнозируемый доход без ущерба для ликвидности и операционной устойчивости.',
+        },
+        {
+          id: 'invest',
+          title: 'Запуск нового направления',
+          shortTitle: 'Новое направление',
+          accountant: 'Отражает затраты на новое направление в общем котле расходов постфактум. Итоговая эффективность становится понятна лишь спустя полгода.',
+          accountantRisk: 'Риск финансировать нерентабельный проект за счет прибыли основного бизнеса без понимания точки безубыточности.',
+          cfo: 'Строит сценарную финансовую модель до старта инвестиций (пессимистичный/базовый/оптимистичный сценарий), задает контрольные точки окупаемости и план-факт контроль.',
+          cfoImpact: 'Решение принимается на цифрах до вложения капитала; убыточные гипотезы отсекаются или корректируются на раннем этапе.',
+        },
+        {
+          id: 'profitdrop',
+          title: 'Выручка растет, прибыль падает',
+          shortTitle: 'Падение прибыли',
+          accountant: 'Сдает корректную декларацию по налогу на прибыль и констатирует факт снижения финансового результата в прошлом периоде без факторной расшифровки причин.',
+          accountantRisk: 'Компания продолжает масштабировать низкомаржинальные контракты или избыточные постоянные расходы, теряя миллионы рублей.',
+          cfo: 'Проводит факторный анализ ОПиУ в разрезе SKU, клиентов и подразделений. За 1–2 дня локализует конкретные точки утечки маржи, скидок и перерасхода.',
+          cfoImpact: 'Точечная корректировка ценообразования, ассортимента и издержек восстанавливает и наращивает чистую рентабельность.',
+        },
+        {
+          id: 'credit',
+          title: 'Кредитование и долг',
+          shortTitle: 'Кредитование и долг',
+          accountant: 'Предоставляет в банк стандартную бухгалтерскую отчетность (Формы 1 и 2), которая часто не отражает реальную экономику группы компаний и занижает кредитоспособность.',
+          accountantRisk: 'Отказ банка, завышенная процентная ставка или привлечение кредита под кабальные ковенанты.',
+          cfo: 'Готовит управленческую консолидацию и защищает финансовую модель перед кредитным комитетом банка, оптимизируя структуру долга и стоимость капитала.',
+          cfoImpact: 'Увеличение доступного лимита финансирования на лучших условиях и безопасная долговая нагрузка (Долг/EBITDA).',
+        },
+        {
+          id: 'cashgaps',
+          title: 'Сокращение и прогноз кассовых разрывов',
+          shortTitle: 'Кассовые разрывы',
+          accountant: 'Оплачивает счета по мере их поступления и наличия остатка на счете, фиксируя движение средств постфактум. Дефицит ликвидности обнаруживается в день обязательных выплат (налоги, ФОТ, поставщики), когда времени на маневр уже нет.',
+          accountantRisk: 'Экстренное привлечение дорогих овердрафтов и займов, задержки зарплаты, остановка отгрузок поставщиками, штрафы и репутационные потери.',
+          cfo: 'Внедряет автоматизированный платежный календарь с горизонтом прогноза 4–12 недель, настраивает лимиты и регламент согласования заявок, синхронизирует график сбора дебиторской задолженности с обязательными платежами и формирует резерв ликвидности.',
+          cfoImpact: 'Потенциальные кассовые разрывы выявляются за 2–4 недели и устраняются заранее за счет приоритизации платежей, переноса сроков или ускорения поступлений. Бизнес работает ритмично без экстренных кредитов и переплат за овердрафт.',
+        },
+        {
+          id: 'costcontrol',
+          title: 'Оптимизация и жесткий контроль затрат для дальнейшего сокращения',
+          shortTitle: 'Контроль затрат',
+          accountant: 'Собирает первичные документы и разносит уже оплаченные расходы по счетам бухучета в конце квартала. Не оценивает экономическую целесообразность затрат, их нормативы и связь с генерацией выручки.',
+          accountantRisk: 'Неконтролируемое раздувание косвенных расходов (OpEx), дублирующиеся сервисы и закупки по завышенным ценам, которые незаметно «проедают» чистую маржу и не позволяют сокращать издержки.',
+          cfo: 'Внедряет бюджетирование по центрам финансовой ответственности (ЦФО), утверждает нормативы и лимиты по каждой статье расходов, запускает казначейский контроль заявок до факта оплаты, проводит тендерный аудит поставщиков и ежемесячный план-факт разбор отклонений для системного сокращения затрат.',
+          cfoImpact: 'Устранение нецелевых и избыточных расходов на 10–20% без потери качества продукта, прозрачность каждого рубля в бюджете, управляемое снижение себестоимости и прямой прирост чистой прибыли.',
+        },
+      ],
+    };
+
+    /**
+     * =========================================================================
+     * 2. APPLICATION STATE
+     * =========================================================================
+     */
+    const state = {
+      companyName: '',
+      revenueMln: 450,
+      industryId: 'prod',
+      lagId: 'medium',
+      selectedIssues: ['margin', 'manual'],
+      selectedPackageId: 2,
+      packageManuallyChosen: false,
+      activeDashTab: 'pnl',
+      activeRoleId: 'dividends',
+      customPhotoDataUrl: '',
+    };
+
+    /**
+     * =========================================================================
+     * 3. FORMATTING & UTILITY HELPERS
+     * =========================================================================
+     */
+    function formatNumber(num, decimals = 0) {
+      return Number(num).toLocaleString('ru-RU', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      });
+    }
+
+    function formatRevenueShort(mln) {
+      if (mln >= 1000) {
+        const bln = mln / 1000;
+        return `${formatNumber(bln, bln % 1 === 0 ? 0 : 2)} млрд ₽`;
+      }
+      return `${formatNumber(mln, 0)} млн ₽`;
+    }
+
+    function formatRublesCompact(rub) {
+      const abs = Math.abs(rub);
+      const sign = rub < 0 ? '−' : '';
+      if (abs >= 1_000_000) {
+        return `${sign}${formatNumber(abs / 1_000_000, abs >= 10_000_000 ? 1 : 2)} млн ₽`;
+      }
+      if (abs >= 1_000) {
+        return `${sign}${formatNumber(Math.round(abs / 1_000), 0)} тыс. ₽`;
+      }
+      return `${sign}${formatNumber(Math.round(abs), 0)} ₽`;
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const textEl = document.getElementById('toastText');
+      if (!container || !textEl) return;
+
+      textEl.textContent = message;
+      container.classList.remove('translate-x-[120%]');
+      container.classList.add('translate-x-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        container.classList.remove('translate-x-0');
+        container.classList.add('translate-x-[120%]');
+      }, 3200);
+    }
+
+    /**
+     * Safe clipboard copy compatible with iframe / sandbox restrictions
+     */
+    function copyTextToClipboard(text, successMsg) {
+      try {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'fixed';
+        tempArea.style.top = '-9999px';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        tempArea.setSelectionRange(0, tempArea.value.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(tempArea);
+
+        if (copied) {
+          showToast(successMsg || 'Скопировано в буфер обмена');
+        } else {
+          showToast('Не удалось скопировать автоматически — выделите текст вручную');
+        }
+      } catch (err) {
+        console.error('Copy failed:', err);
+        showToast('Не удалось скопировать автоматически');
+      }
+    }
+
+    /**
+     * Graceful photo error handler (runs globally for img onerror)
+     */
+    window.handlePhotoError = function (imgEl) {
+      if (!imgEl || imgEl.dataset.fallbackApplied === '1') return;
+      imgEl.dataset.fallbackApplied = '1';
+      imgEl.src = CONFIG.cfo.fallbackPhotoUrl;
+    };
+
+    /**
+     * Applies CFO photo URL to both hero and final CTA portrait cards
+     */
+    function applyCfoPhotoSrc(src) {
+      ['heroCfoPhoto', 'ctaCfoPhoto'].forEach((id) => {
+        const img = document.getElementById(id);
+        if (img) {
+          img.dataset.fallbackApplied = '0';
+          img.referrerPolicy = 'no-referrer';
+          img.src = src;
+        }
+      });
+    }
+
+    /**
+     * Loads portrait image from public Pinterest Pin widget JSONP
+     * Tests HD (736x) version first, then falls back to standard pin image URL
+     */
+    function tryLoadPinterestPortrait(pinId) {
+      if (!pinId || state.customPhotoDataUrl) return;
+      try {
+        const callbackName = 'pinterestPinCb_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+        window[callbackName] = function (resp) {
+          try {
+            const pin = resp && resp.data && resp.data[0];
+            const imagesObj = pin && pin.images ? pin.images : null;
+            if (!imagesObj || state.customPhotoDataUrl) return;
+
+            const rawUrl =
+              (imagesObj['736x'] && imagesObj['736x'].url) ||
+              (imagesObj['originals'] && imagesObj['originals'].url) ||
+              (imagesObj['564x'] && imagesObj['564x'].url) ||
+              (imagesObj['474x'] && imagesObj['474x'].url) ||
+              (imagesObj['237x'] && imagesObj['237x'].url) ||
+              (Object.values(imagesObj)[0] && Object.values(imagesObj)[0].url);
+
+            if (!rawUrl) return;
+
+            const hiResUrl = rawUrl.replace(/\/23[67]x\//, '/736x/');
+            const probe = new Image();
+            probe.referrerPolicy = 'no-referrer';
+            probe.onload = function () {
+              if (!state.customPhotoDataUrl) {
+                applyCfoPhotoSrc(hiResUrl);
+              }
+            };
+            probe.onerror = function () {
+              if (!state.customPhotoDataUrl) {
+                applyCfoPhotoSrc(rawUrl);
+              }
+            };
+            probe.src = hiResUrl;
+          } catch (innerErr) {
+            // Silently keep fallback
+          } finally {
+            try {
+              delete window[callbackName];
+            } catch (_) {}
+          }
+        };
+
+        const script = document.createElement('script');
+        script.src = `https://widgets.pinterest.com/v3/pidgets/pins/info/?pin_ids=${encodeURIComponent(pinId)}&callback=${callbackName}`;
+        script.async = true;
+        script.onerror = function () {
+          try {
+            delete window[callbackName];
+          } catch (_) {}
+        };
+        document.head.appendChild(script);
+      } catch (err) {
+        // Ignore network/CSP failures cleanly
+      }
+    }
+
+    /**
+     * Generates a shareable URL containing the current calculator & personalization state
+     */
+    function buildShareableUrl() {
+      try {
+        const hasOrigin = window.location.origin && window.location.origin !== 'null';
+        const baseUrl = hasOrigin
+          ? `${window.location.origin}${window.location.pathname}`
+          : window.location.href.split('?')[0];
+        const params = new URLSearchParams();
+
+        if (state.companyName && state.companyName.trim()) {
+          params.set('company', state.companyName.trim());
+        }
+        params.set('rev', String(state.revenueMln));
+        params.set('ind', state.industryId);
+        params.set('lag', state.lagId);
+        params.set('pkg', String(state.selectedPackageId));
+        if (state.selectedIssues.length > 0) {
+          params.set('issues', state.selectedIssues.join(','));
+        }
+        return `${baseUrl}?${params.toString()}`;
+      } catch (err) {
+        return window.location.href;
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 4. CORE FINANCIAL MODEL COMPUTATION
+     * =========================================================================
+     */
+    function computeModel() {
+      const industry = CONFIG.industries.find((i) => i.id === state.industryId) || CONFIG.industries[0];
+      const lag = CONFIG.lags.find((l) => l.id === state.lagId) || CONFIG.lags[1];
+      const selectedIssueObjects = CONFIG.issues.filter((iss) => state.selectedIssues.includes(iss.id));
+
+      // Recommend package by annual revenue scale
+      const recommendedPkg =
+        CONFIG.packages.find((p) => state.revenueMln >= p.minRev && state.revenueMln <= p.maxRev) ||
+        CONFIG.packages[1];
+
+      if (!state.packageManuallyChosen) {
+        state.selectedPackageId = recommendedPkg.id;
+      }
+
+      const pkg = CONFIG.packages.find((p) => p.id === state.selectedPackageId) || recommendedPkg;
+
+      // Differentiated weights for selected control loss zones
+      const issuesDelta = selectedIssueObjects.reduce((sum, iss) => sum + iss.weight, 0);
+      const baseDelta = lag.kLag + issuesDelta;
+      const adjustedDelta = baseDelta * industry.kInd;
+      const isCapped = adjustedDelta > industry.maxCap;
+      const marginDelta = Math.min(adjustedDelta, industry.maxCap);
+
+      const annualRevenueRub = state.revenueMln * 1_000_000;
+      const annualUpsideRub = annualRevenueRub * marginDelta;
+      const monthlyUpsideRub = annualUpsideRub / 12;
+
+      const annualPkgCostRub = pkg.price * 12;
+      const roiPct = annualPkgCostRub > 0
+        ? ((annualUpsideRub - annualPkgCostRub) / annualPkgCostRub) * 100
+        : 0;
+
+      // Market salary benchmark for in-house CFO scaled to company revenue
+      let inhouseNetMonthly = 300000;
+      if (state.revenueMln > 1500) {
+        inhouseNetMonthly = 600000;
+      } else if (state.revenueMln > 800) {
+        inhouseNetMonthly = 500000;
+      } else if (state.revenueMln > 300) {
+        inhouseNetMonthly = 400000;
+      }
+
+      const inhouseGrossAnnual = inhouseNetMonthly * CONFIG.math.payrollTaxMultiplier * 12;
+      const inhouseTaxAnnual = inhouseNetMonthly * (CONFIG.math.payrollTaxMultiplier - 1) * 12;
+      const inhouseHiringCost = inhouseNetMonthly * CONFIG.math.hiringMonthsEquivalent;
+      const inhouseTotalAnnual = inhouseGrossAnnual + inhouseHiringCost;
+      const annualBudgetSavings = Math.max(0, inhouseTotalAnnual - annualPkgCostRub);
+
+      return {
+        industry,
+        lag,
+        selectedIssueObjects,
+        recommendedPkg,
+        pkg,
+        issuesDelta,
+        baseDelta,
+        adjustedDelta,
+        isCapped,
+        marginDelta,
+        annualRevenueRub,
+        annualUpsideRub,
+        monthlyUpsideRub,
+        annualPkgCostRub,
+        roiPct,
+        inhouseNetMonthly,
+        inhouseTaxAnnual,
+        inhouseHiringCost,
+        inhouseTotalAnnual,
+        annualBudgetSavings,
+      };
+    }
+
+    /**
+     * =========================================================================
+     * 5. DYNAMIC UI RENDERERS
+     * =========================================================================
+     */
+    function renderPersonalization() {
+      const badgeEl = document.getElementById('heroCompanyBadge');
+      const headlineEl = document.getElementById('heroHeadline');
+      const leadCompanyInput = document.getElementById('leadCompany');
+      const cleanName = state.companyName.trim();
+
+      if (badgeEl) {
+        badgeEl.textContent = cleanName
+          ? `Персональное предложение для «${cleanName}» • Частный CFO`
+          : 'Индивидуальное коммерческое предложение • Бизнес с выручкой до 3 млрд ₽/год';
+      }
+
+      if (headlineEl) {
+        headlineEl.innerHTML = cleanName
+          ? `Автоматизация финансового управления<br class="hidden sm:inline" /> для ${cleanName}`
+          : 'Автоматизация управленческого учета<br class="hidden sm:inline" /> и сопровождение частного CFO';
+      }
+
+      if (leadCompanyInput && cleanName && !leadCompanyInput.value) {
+        leadCompanyInput.value = cleanName;
+      }
+    }
+
+    function renderCalculatorInputs() {
+      // Sync revenue controls
+      const slider = document.getElementById('revenueSlider');
+      const numInput = document.getElementById('revenueNumberInput');
+      if (slider) slider.value = String(state.revenueMln);
+      if (numInput && document.activeElement !== numInput) {
+        numInput.value = String(state.revenueMln);
+      }
+
+      // Highlight active revenue presets
+      document.querySelectorAll('.rev-preset-btn').forEach((btn) => {
+        const isActive = Number(btn.dataset.revPreset) === state.revenueMln;
+        btn.className = isActive
+          ? 'rev-preset-btn px-2.5 py-1 text-xs font-semibold rounded-lg border border-gold-400 bg-gold-400/15 text-gold-300 transition-colors'
+          : 'rev-preset-btn px-2.5 py-1 text-xs font-medium rounded-lg border border-navy-600 text-sky-200 hover:border-gold-400 transition-colors';
+      });
+
+      // Render Industry Buttons
+      const industryGrid = document.getElementById('industryGrid');
+      if (industryGrid) {
+        industryGrid.innerHTML = CONFIG.industries
+          .map((ind) => {
+            const active = ind.id === state.industryId;
+            return `
+              <button
+                type="button"
+                data-industry-id="${ind.id}"
+                class="industry-btn text-left px-3.5 py-2.5 rounded-xl border transition-all ${
+                  active
+                    ? 'bg-navy-950 border-gold-400 text-gold-300 shadow-md shadow-gold-400/10'
+                    : 'bg-navy-900/70 border-navy-700 text-sky-100 hover:border-navy-600 hover:bg-navy-800'
+                }"
+              >
+                <div class="text-xs font-semibold leading-snug">${ind.label}</div>
+                <div class="text-[11px] mt-0.5 tabular-nums ${active ? 'text-emerald-400 font-semibold' : 'text-sky-300/75'}">
+                  Коэф. ×${formatNumber(ind.kInd, 2)} • до ${formatNumber(ind.maxCap * 100, 1)}%
+                </div>
+              </button>
+            `;
+          })
+          .join('');
+      }
+
+      // Render Reporting Lag Buttons
+      const lagGrid = document.getElementById('lagGrid');
+      if (lagGrid) {
+        lagGrid.innerHTML = CONFIG.lags
+          .map((lag) => {
+            const active = lag.id === state.lagId;
+            return `
+              <button
+                type="button"
+                data-lag-id="${lag.id}"
+                class="lag-btn text-left p-3 rounded-xl border transition-all ${
+                  active
+                    ? 'bg-navy-950 border-gold-400 text-white shadow-md shadow-gold-400/10'
+                    : 'bg-navy-900/70 border-navy-700 text-sky-100 hover:border-navy-600 hover:bg-navy-800'
+                }"
+              >
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold ${active ? 'text-gold-300' : 'text-sky-100'}">${lag.label}</span>
+                  <span class="text-[11px] font-bold text-emerald-400 tabular-nums">+${formatNumber(lag.kLag * 100, 1)}%</span>
+                </div>
+                <div class="text-[11px] text-sky-300/75 mt-1">${lag.sublabel}</div>
+              </button>
+            `;
+          })
+          .join('');
+      }
+
+      // Render Control Loss Zones (Multi-select)
+      const issuesList = document.getElementById('issuesList');
+      if (issuesList) {
+        issuesList.innerHTML = CONFIG.issues
+          .map((iss) => {
+            const checked = state.selectedIssues.includes(iss.id);
+            return `
+              <button
+                type="button"
+                data-issue-id="${iss.id}"
+                class="issue-btn w-full text-left flex items-start justify-between gap-3 p-3 rounded-xl border transition-all ${
+                  checked
+                    ? 'bg-navy-950 border-emerald-500/60 text-white'
+                    : 'bg-navy-900/60 border-navy-700 text-sky-200 hover:border-navy-600 hover:bg-navy-800/70'
+                }"
+              >
+                <div class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-md flex items-center justify-center shrink-0 mt-0.5 border transition-colors ${
+                    checked
+                      ? 'bg-emerald-400 border-emerald-400 text-navy-950'
+                      : 'bg-navy-950 border-navy-600 text-transparent'
+                  }">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="text-xs sm:text-[13px] font-medium leading-snug ${checked ? 'text-sky-50' : 'text-sky-200/90'}">${iss.label}</div>
+                    <div class="text-[11px] text-sky-300/70 mt-0.5">${iss.tag}</div>
+                  </div>
+                </div>
+                <span class="shrink-0 px-2 py-0.5 rounded-md text-[11px] font-semibold tabular-nums ${
+                  checked
+                    ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
+                    : 'bg-navy-950 text-sky-300/75 border border-navy-700'
+                }">
+                  +${formatNumber(iss.weight * 100, 2)} п.п.
+                </span>
+              </button>
+            `;
+          })
+          .join('');
+      }
+    }
+
+    function renderCalculatorOutput(m) {
+      const kIndFmt = formatNumber(m.industry.kInd, 2);
+      const capFmt = formatNumber(m.industry.maxCap * 100, 1);
+      const lagPct = formatNumber(m.lag.kLag * 100, 2);
+      const issuesPct = formatNumber(m.issuesDelta * 100, 2);
+      const basePct = formatNumber(m.baseDelta * 100, 2);
+      const adjustedPct = formatNumber(m.adjustedDelta * 100, 2);
+      const finalPct = formatNumber(m.marginDelta * 100, 2);
+
+      const setText = (id, text) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+      };
+
+      setText('calcIndustryBadge', `Отрасль: ${m.industry.label} (×${kIndFmt})`);
+      setText('calcRevenueBadge', `${formatRevenueShort(state.revenueMln)}/год`);
+      setText('outAnnualUpside', `+${formatRublesCompact(m.annualUpsideRub)}`);
+      setText('outMonthlyUpside', `+${formatRublesCompact(m.monthlyUpsideRub)}/мес`);
+      setText('outMarginDelta', `+${finalPct} п.п.`);
+      setText('outCapNote', m.isCapped ? `сработал потолок отрасли: ${capFmt}%` : `потолок отрасли: ${capFmt}%`);
+      setText('outRoi', `${Math.round(m.roiPct)}%`);
+      setText('outRoiPkgNote', `к пакету ${formatNumber(m.pkg.price / 1000, 0)} тыс. ₽/мес`);
+      setText('outLagShift', m.lag.shiftText);
+      setText('outIndustryFocus', m.industry.focus);
+
+      // Detailed Formula Breakdown inside accordion
+      const methBody = document.getElementById('methodologyBody');
+      if (methBody) {
+        const issuesBreakdown = m.selectedIssueObjects.length
+          ? m.selectedIssueObjects.map((i) => `${i.tag} (+${formatNumber(i.weight * 100, 2)}%)`).join(', ')
+          : 'не выбраны (0,00%)';
+
+        methBody.innerHTML = `
+          <div class="p-3 rounded-xl bg-navy-900 border border-navy-700 space-y-1.5 tabular-nums">
+            <div><strong class="text-gold-300">1. База потерь:</strong> Лаг «${m.lag.label}» (<span class="text-emerald-400">+${lagPct}%</span>) + Зоны потерь (<span class="text-emerald-400">+${issuesPct}%</span>) = <strong class="text-white">${basePct}%</strong></div>
+            <div class="text-[10px] text-sky-300/75">Выбрано: ${issuesBreakdown}</div>
+            <div><strong class="text-gold-300">2. Отраслевой множитель:</strong> ${basePct}% × <span class="text-emerald-400">${kIndFmt}</span> = ${adjustedPct}%${m.isCapped ? ` → ограничено потолком <strong class="text-gold-300">${capFmt}%</strong>` : ''} → итого <strong class="text-emerald-400">+${finalPct} п.п.</strong></div>
+            <div><strong class="text-gold-300">3. Годовой эффект:</strong> ${formatRevenueShort(state.revenueMln)} × ${finalPct}% = <strong class="text-emerald-400">+${formatRublesCompact(m.annualUpsideRub)}/год</strong></div>
+            <div><strong class="text-gold-300">4. Окупаемость (ROI):</strong> (${formatRublesCompact(m.annualUpsideRub)} − ${formatRublesCompact(m.annualPkgCostRub)}) / ${formatRublesCompact(m.annualPkgCostRub)} = <strong class="text-emerald-400">${Math.round(m.roiPct)}%</strong></div>
+          </div>
+          <p>Расчет носит консервативный характер и уточняется на 30-минутной диагностике вашей текущей отчетности.</p>
+        `;
+      }
+
+      // Live Visible Footnote directly below calculator card
+      const footnoteEl = document.getElementById('industryCoeffFootnote');
+      if (footnoteEl) {
+        footnoteEl.innerHTML = `
+          <span class="font-semibold text-gold-300">Отраслевой коэффициент (${m.industry.label}):</span>
+          <span class="font-bold text-emerald-400 tabular-nums">×${kIndFmt}</span>
+          <span class="text-sky-300/80 tabular-nums">(потолок ${capFmt}% от выручки)</span>.
+          ${m.industry.coeffNote}
+        `;
+      }
+
+      // Update Sticky ROI Bar
+      setText('stickyUpside', `+${formatRublesCompact(m.annualUpsideRub)}`);
+      setText('stickyPackage', `${m.pkg.name} (${formatNumber(m.pkg.price / 1000, 0)} тыс. ₽/мес)`);
+      setText('stickyRoi', `${Math.round(m.roiPct)}%`);
+    }
+
+    function renderRoadmap() {
+      const grid = document.getElementById('roadmapGrid');
+      if (!grid) return;
+
+      grid.innerHTML = CONFIG.roadmapStages
+        .map((st) => {
+          const matchedIssues = CONFIG.issues.filter(
+            (iss) => iss.roadmapStage === st.stage && state.selectedIssues.includes(iss.id)
+          );
+
+          const badgesHtml = matchedIssues.length
+            ? `<div class="flex flex-wrap gap-1.5 pt-1">
+                ${matchedIssues
+                  .map(
+                    (iss) => `
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-gold-400/15 border border-gold-400/45 text-[10px] font-semibold text-gold-300">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+                    ${iss.tag}
+                  </span>`
+                  )
+                  .join('')}
+              </div>`
+            : '';
+
+          return `
+            <div class="rounded-2xl bg-navy-850 border ${
+              matchedIssues.length ? 'border-gold-400/50 shadow-lg shadow-gold-400/5' : 'border-navy-700'
+            } p-6 flex flex-col justify-between space-y-5 print-break-inside-avoid">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider tabular-nums">Этап 0${st.stage}</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-navy-950 border border-navy-700 text-xs font-semibold text-sky-200 tabular-nums">${st.period}</span>
+                </div>
+                <h3 class="text-base sm:text-lg font-semibold text-gold-300 leading-snug">${st.title}</h3>
+                ${badgesHtml}
+                <ul class="space-y-2 pt-2">
+                  ${st.tasks
+                    .map(
+                      (t) => `
+                    <li class="flex items-start gap-2 text-xs text-sky-100/90 leading-relaxed">
+                      <span class="text-emerald-400 font-bold mt-0.5">•</span>
+                      <span>${t}</span>
+                    </li>`
+                    )
+                    .join('')}
+                </ul>
+              </div>
+              <div class="pt-4 border-t border-navy-700">
+                <p class="text-[10px] uppercase tracking-wider text-sky-300/75 font-semibold">Измеримый итог этапа</p>
+                <p class="text-xs font-medium text-emerald-300 mt-1 leading-snug">${st.outcome}</p>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function renderDemoDashboard(m) {
+      const revLabel = document.getElementById('demoRevLabel');
+      if (revLabel) revLabel.textContent = `${formatRevenueShort(state.revenueMln)}/год`;
+
+      // Highlight active tab button
+      document.querySelectorAll('.dash-tab-btn').forEach((btn) => {
+        const active = btn.dataset.dashTab === state.activeDashTab;
+        btn.className = active
+          ? 'dash-tab-btn px-3.5 py-2 text-xs font-semibold rounded-lg bg-gold-400 text-navy-950 shadow-sm transition-all'
+          : 'dash-tab-btn px-3.5 py-2 text-xs font-medium rounded-lg text-sky-200 hover:text-gold-300 transition-all';
+      });
+
+      const body = document.getElementById('demoDashboardContent');
+      if (!body) return;
+
+      const monthlyRev = m.annualRevenueRub / 12;
+      const baseNetProfitYear = m.annualRevenueRub * m.industry.baseNetMargin;
+      const targetNetProfitYear = baseNetProfitYear + m.annualUpsideRub;
+      const targetMarginPct = (m.industry.baseNetMargin + m.marginDelta) * 100;
+
+      if (state.activeDashTab === 'pnl') {
+        const linesHtml = m.industry.lines
+          .map((line) => {
+            const lineRevYear = m.annualRevenueRub * line.share;
+            const lineMarginRub = lineRevYear * line.margin;
+            const barWidth = Math.min(100, Math.round(line.margin * 200));
+            return `
+              <div class="p-3.5 rounded-xl bg-navy-950 border border-navy-700 space-y-2">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <span class="font-semibold text-sky-100">${line.name}</span>
+                  <span class="font-bold text-emerald-400 tabular-nums">Маржа ${Math.round(line.margin * 100)}%</span>
+                </div>
+                <div class="w-full h-2 bg-navy-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-emerald-400 rounded-full" style="width:${barWidth}%"></div>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-sky-300/80 tabular-nums">
+                  <span>Выручка: ${formatRublesCompact(lineRevYear)}/год (${Math.round(line.share * 100)}%)</span>
+                  <span>Валовая маржа: <strong class="text-sky-100">${formatRublesCompact(lineMarginRub)}</strong></span>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        body.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+            <div class="p-4 rounded-xl bg-navy-950 border border-navy-700">
+              <p class="text-[11px] text-sky-300/80">Среднемесячная выручка</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">${formatRublesCompact(monthlyRev)}</p>
+              <p class="text-[11px] text-sky-200/75 mt-0.5">Закрытие ОПиУ к 3–5 числу</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-950 border border-navy-700">
+              <p class="text-[11px] text-sky-300/80">Чистая прибыль (текущий бенчмарк)</p>
+              <p class="text-xl font-bold text-sky-100 mt-1 tabular-nums">${formatRublesCompact(baseNetProfitYear)}/год</p>
+              <p class="text-[11px] text-sky-300/75 mt-0.5">Базовая ROS отрасли: ${formatNumber(m.industry.baseNetMargin * 100, 1)}%</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-950/50 border border-emerald-500/45">
+              <p class="text-[11px] text-sky-200">Целевая прибыль после автоматизации</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">${formatRublesCompact(targetNetProfitYear)}/год</p>
+              <p class="text-[11px] text-emerald-300 mt-0.5">ROS: ${formatNumber(targetMarginPct, 2)}% (+${formatNumber(m.marginDelta * 100, 2)} п.п.)</p>
+            </div>
+          </div>
+          <div class="space-y-2.5">
+            <p class="text-xs font-semibold text-gold-300">Разрез маржинальности по направлениям (${m.industry.label}):</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">${linesHtml}</div>
+          </div>
+        `;
+      } else if (state.activeDashTab === 'cashflow') {
+        const weeks = [
+          { label: 'Нед. 1', inflow: 0.24, outflow: 0.21, bal: 0.19 },
+          { label: 'Нед. 2', inflow: 0.27, outflow: 0.22, bal: 0.24 },
+          { label: 'Нед. 3', inflow: 0.21, outflow: 0.26, bal: 0.19, alert: 'Пик налогов и ФОТ — заранее перекрыт резервом' },
+          { label: 'Нед. 4', inflow: 0.30, outflow: 0.23, bal: 0.26 },
+          { label: 'Нед. 5', inflow: 0.26, outflow: 0.22, bal: 0.30 },
+          { label: 'Нед. 6', inflow: 0.28, outflow: 0.24, bal: 0.34 },
+        ];
+        const safeReserve = monthlyRev * 0.15;
+
+        body.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+            <div class="p-4 rounded-xl bg-navy-950 border border-navy-700">
+              <p class="text-[11px] text-sky-300/80">Горизонт платежного календаря</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">12 недель</p>
+              <p class="text-[11px] text-sky-200/75 mt-0.5">Автосбор заявок и банковских выписок</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-950 border border-navy-700">
+              <p class="text-[11px] text-sky-300/80">Неснижаемый резерв ликвидности</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">${formatRublesCompact(safeReserve)}</p>
+              <p class="text-[11px] text-sky-200/75 mt-0.5">Буфер безопасности (15% мес. выручки)</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-950/50 border border-emerald-500/45">
+              <p class="text-[11px] text-sky-200">Прогноз кассовых разрывов</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">0 разрывов</p>
+              <p class="text-[11px] text-emerald-300 mt-0.5">Пики выплат сглаживаются за 2–4 недели</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-navy-950 border border-navy-700 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <p class="text-xs font-semibold text-gold-300">Прогноз остатка денежных средств по неделям</p>
+              <span class="text-[11px] text-emerald-300">Синхронизация поступлений и обязательств</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-2">
+              ${weeks
+                .map((w) => {
+                  const balRub = monthlyRev * w.bal;
+                  const barH = Math.round(w.bal * 220);
+                  return `
+                    <div class="p-3 rounded-xl bg-navy-900 border ${w.alert ? 'border-gold-400/50' : 'border-navy-700'} flex flex-col justify-between gap-2">
+                      <div class="flex items-center justify-between text-[11px]">
+                        <span class="font-semibold text-sky-200">${w.label}</span>
+                        ${w.alert ? '<span class="w-2 h-2 rounded-full bg-gold-400" title="' + w.alert + '"></span>' : ''}
+                      </div>
+                      <div class="h-16 flex items-end">
+                        <div class="w-full rounded-t-md ${w.alert ? 'bg-gold-400/80' : 'bg-emerald-400/80'}" style="height:${Math.min(100, barH)}%"></div>
+                      </div>
+                      <div class="text-xs font-bold text-emerald-400 tabular-nums">${formatRublesCompact(balRub)}</div>
+                    </div>
+                  `;
+                })
+                .join('')}
+            </div>
+            <p class="text-[11px] text-sky-300/80">
+              <span class="text-gold-300 font-semibold">Нед. 3:</span> плановый налоговый и зарплатный пик заранее виден в календаре — за 14 дней настраивается график поступлений и лимиты заявок.
+            </p>
+          </div>
+        `;
+      } else {
+        // Factor Analysis Tab
+        const f1 = m.annualUpsideRub * 0.42;
+        const f2 = m.annualUpsideRub * 0.31;
+        const f3 = m.annualUpsideRub * 0.17;
+        const f4 = m.annualUpsideRub * 0.10;
+
+        const factors = [
+          { name: 'Устранение убыточных SKU / проектов и оптимизация скидок', val: f1, pct: 42 },
+          { name: 'Жесткий контроль и сокращение нецелевых расходов (OpEx / закупки)', val: f2, pct: 31 },
+          { name: 'Ускорение оборачиваемости дебиторки и склада (снижение овердрафтов)', val: f3, pct: 17 },
+          { name: 'Сценарный расчет решений «до» и налоговая эффективность', val: f4, pct: 10 },
+        ];
+
+        body.innerHTML = `
+          <div class="p-5 rounded-xl bg-navy-950 border border-navy-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-navy-700 pb-3">
+              <div>
+                <p class="text-xs font-semibold text-gold-300">Факторная декомпозиция прироста чистой прибыли</p>
+                <p class="text-[11px] text-sky-300/80 mt-0.5">За счет каких управленческих рычагов формируется годовой эффект</p>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-sky-300">Итого прирост:</span>
+                <span class="ml-1.5 text-lg font-bold text-emerald-400 tabular-nums">+${formatRublesCompact(m.annualUpsideRub)}/год</span>
+              </div>
+            </div>
+            <div class="space-y-3.5">
+              ${factors
+                .map(
+                  (f) => `
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-3 text-xs">
+                    <span class="text-sky-100">${f.name}</span>
+                    <span class="font-bold text-emerald-400 tabular-nums shrink-0">+${formatRublesCompact(f.val)} (${f.pct}%)</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-navy-850 rounded-full overflow-hidden border border-navy-700">
+                    <div class="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 rounded-full" style="width:${f.pct * 2.1}%"></div>
+                  </div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function renderRolesSection() {
+      const tabsContainer = document.getElementById('roleTabsContainer');
+      const activeScenario =
+        CONFIG.roleScenarios.find((s) => s.id === state.activeRoleId) || CONFIG.roleScenarios[0];
+
+      if (tabsContainer) {
+        tabsContainer.innerHTML = CONFIG.roleScenarios
+          .map((sc, idx) => {
+            const active = sc.id === activeScenario.id;
+            const num = String(idx + 1).padStart(2, '0');
+            return `
+              <button
+                type="button"
+                data-role-id="${sc.id}"
+                class="role-tab-btn text-left p-3.5 rounded-xl border transition-all ${
+                  active
+                    ? 'bg-navy-950 border-gold-400 shadow-lg shadow-gold-400/10'
+                    : 'bg-navy-850 border-navy-700 hover:border-navy-600 hover:bg-navy-800'
+                }"
+              >
+                <div class="text-[11px] font-bold uppercase tracking-wider tabular-nums ${
+                  active ? 'text-emerald-400' : 'text-sky-300/75'
+                }">Кейс ${num}</div>
+                <div class="text-xs sm:text-sm font-semibold mt-1 leading-snug ${
+                  active ? 'text-gold-300' : 'text-sky-100'
+                }">${sc.title}</div>
+              </button>
+            `;
+          })
+          .join('');
+      }
+
+      const setEl = (id, text) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+      };
+
+      setEl('roleAccSummary', activeScenario.accountant);
+      setEl('roleAccRisk', activeScenario.accountantRisk);
+      setEl('roleCfoSummary', activeScenario.cfo);
+      setEl('roleCfoImpact', activeScenario.cfoImpact);
+    }
+
+    function renderEconomySection(m) {
+      const setEl = (id, text) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+      };
+
+      setEl('econRevSpan', `${formatRevenueShort(state.revenueMln)}/год`);
+      setEl('econAnnualSavings', formatRublesCompact(m.annualBudgetSavings));
+
+      setEl('econInhouseTotal', formatRublesCompact(m.inhouseTotalAnnual));
+      setEl('econInhouseNet', `${formatNumber(m.inhouseNetMonthly / 1000, 0)} тыс. ₽/мес`);
+      setEl('econInhouseTax', `${formatRublesCompact(m.inhouseTaxAnnual)}/год`);
+      setEl('econInhouseHire', formatRublesCompact(m.inhouseHiringCost));
+
+      setEl('econOutsourceTotal', formatRublesCompact(m.annualPkgCostRub));
+      setEl('econOutsourcePkg', m.pkg.name);
+
+      // Update comparison bars proportionally
+      const maxVal = Math.max(m.inhouseTotalAnnual, m.annualPkgCostRub, m.annualUpsideRub, 1);
+      const inhousePct = Math.max(12, Math.round((m.inhouseTotalAnnual / maxVal) * 100));
+      const outsourcePct = Math.max(10, Math.round((m.annualPkgCostRub / maxVal) * 100));
+      const upsidePct = Math.max(12, Math.round((m.annualUpsideRub / maxVal) * 100));
+
+      setEl('barInhouseVal', formatRublesCompact(m.inhouseTotalAnnual));
+      setEl('barOutsourceVal', formatRublesCompact(m.annualPkgCostRub));
+      setEl('barUpsideVal', `+${formatRublesCompact(m.annualUpsideRub)}`);
+
+      const setWidth = (id, pct) => {
+        const el = document.getElementById(id);
+        if (el) el.style.width = `${pct}%`;
+      };
+      setWidth('barInhouseFill', inhousePct);
+      setWidth('barOutsourceFill', outsourcePct);
+      setWidth('barUpsideFill', upsidePct);
+    }
+
+    function renderPackages(m) {
+      const grid = document.getElementById('packagesGrid');
+      if (!grid) return;
+
+      grid.innerHTML = CONFIG.packages
+        .map((pkg) => {
+          const isSelected = pkg.id === m.pkg.id;
+          const isRecommended = pkg.id === m.recommendedPkg.id;
+          const pkgAnnual = pkg.price * 12;
+          const pkgRoi = Math.round(((m.annualUpsideRub - pkgAnnual) / pkgAnnual) * 100);
+
+          return `
+            <div
+              data-package-id="${pkg.id}"
+              class="package-card cursor-pointer rounded-2xl p-6 flex flex-col justify-between space-y-6 transition-all print-break-inside-avoid ${
+                isSelected
+                  ? 'bg-navy-950 border-2 border-gold-400 shadow-2xl shadow-gold-400/10'
+                  : 'bg-navy-850 border border-navy-700 hover:border-gold-400/50'
+              }"
+            >
+              <div class="space-y-4">
+                <div class="flex items-center justify-between gap-2 min-h-[24px]">
+                  <span class="text-[11px] font-medium text-sky-300/80">${pkg.revenueRange}</span>
+                  ${
+                    isRecommended
+                      ? '<span class="px-2.5 py-0.5 rounded-full bg-gold-400/20 border border-gold-400/50 text-[10px] font-semibold text-gold-300 uppercase tracking-wider">Оптимально</span>'
+                      : ''
+                  }
+                </div>
+
+                <div>
+                  <h3 class="text-lg font-semibold text-gold-300">${pkg.name}</h3>
+                  <div class="flex items-baseline gap-1.5 mt-2">
+                    <span class="text-2xl sm:text-3xl font-bold text-emerald-400 tabular-nums">${pkg.priceDisplay}</span>
+                    <span class="text-xs text-sky-300">/ мес</span>
+                  </div>
+                  <p class="text-[11px] text-sky-200/80 mt-1">${pkg.involvement}</p>
+                </div>
+
+                <p class="text-xs text-sky-100/90 leading-relaxed pb-3 border-b border-navy-700">
+                  ${pkg.focus}
+                </p>
+
+                <ul class="space-y-2.5">
+                  ${pkg.features
+                    .map(
+                      (feat) => `
+                    <li class="flex items-start gap-2 text-xs text-sky-100 leading-snug">
+                      <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                      </svg>
+                      <span>${feat}</span>
+                    </li>`
+                    )
+                    .join('')}
+                </ul>
+              </div>
+
+              <div class="pt-4 border-t border-navy-700 space-y-3">
+                <div class="flex items-center justify-between text-xs tabular-nums">
+                  <span class="text-sky-300/80">Прогноз ROI (12 мес.):</span>
+                  <strong class="text-emerald-400 font-bold">${pkgRoi}%</strong>
+                </div>
+                <div class="w-full py-2.5 px-4 rounded-xl text-center text-xs font-semibold transition-colors ${
+                  isSelected
+                    ? 'bg-gold-400 text-navy-950'
+                    : 'bg-navy-900 text-sky-100 border border-navy-600'
+                }">
+                  ${isSelected ? '✓ Выбран для расчета и заявки' : 'Выбрать этот формат'}
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function buildSummaryMessage(m) {
+      const companyPart = state.companyName.trim()
+        ? `— Компания: ${state.companyName.trim()}\n`
+        : '';
+      const issuesText = m.selectedIssueObjects.length
+        ? m.selectedIssueObjects.map((i) => i.tag).join(', ')
+        : 'Комплексная настройка управленческого учета';
+
+      return [
+        'Добрый день, Евгения Васильевна! Ознакомился с предложением по автоматизации управленческого учета и сопровождению CFO.',
+        '',
+        'Параметры моего расчета:',
+        `${companyPart}— Годовая выручка: ${formatRevenueShort(state.revenueMln)}/год`,
+        `— Отрасль: ${m.industry.label} (отраслевой коэф. ×${formatNumber(m.industry.kInd, 2)})`,
+        `— Текущее закрытие отчетности: ${m.lag.label}`,
+        `— Приоритетные задачи: ${issuesText}`,
+        `— Расчетный потенциал: +${formatRublesCompact(m.annualUpsideRub)}/год (+${formatNumber(m.marginDelta * 100, 2)} п.п. к рентабельности)`,
+        `— Интересующий формат: «${m.pkg.name}» (${m.pkg.priceDisplay}/мес, прогноз ROI ${Math.round(m.roiPct)}%)`,
+        '',
+        'Хотел(а) бы обсудить план автоматизации и формат работы на 30-минутной встрече.',
+      ].join('\n');
+    }
+
+    function renderMessengerLinks(m) {
+      const message = buildSummaryMessage(m);
+      const encodedText = encodeURIComponent(message);
+
+      const previewEl = document.getElementById('messengerPreviewText');
+      if (previewEl) previewEl.textContent = message;
+
+      const telegramUrl = `https://t.me/${CONFIG.cfo.telegramUsername}?text=${encodedText}`;
+      const ctaTg = document.getElementById('ctaTelegramBtn');
+      const stickyTg = document.getElementById('stickyTelegramLink');
+      if (ctaTg) ctaTg.href = telegramUrl;
+      if (stickyTg) stickyTg.href = telegramUrl;
+
+      const emailSubject = encodeURIComponent(
+        `Запрос по расчету CFO${state.companyName.trim() ? ' — ' + state.companyName.trim() : ''} (${formatRevenueShort(state.revenueMln)}/год)`
+      );
+      const emailUrl = `mailto:${CONFIG.cfo.email}?subject=${emailSubject}&body=${encodedText}`;
+      const ctaEmail = document.getElementById('ctaEmailBtn');
+      if (ctaEmail) ctaEmail.href = emailUrl;
+    }
+
+    /**
+     * Builds a dedicated high-contrast executive A4 HTML document for PDF export
+     * Contains full calculations, step-by-step profit growth formulas, package & 12-month economy
+     */
+    function buildPdfTemplateHtml(m) {
+      const todayStr = new Date().toLocaleDateString('ru-RU', {
+        day: '2-digit',
+        month: 'long',
+        year: 'numeric',
+      });
+      const companyLine =
+        state.companyName && state.companyName.trim()
+          ? `Подготовлено для: <strong style="color:#f4d378;">${state.companyName.trim()}</strong>`
+          : 'Персональный финансовый расчет (Executive Business Case)';
+
+      const kIndFmt = formatNumber(m.industry.kInd, 2);
+      const capFmt = formatNumber(m.industry.maxCap * 100, 1);
+      const lagPct = formatNumber(m.lag.kLag * 100, 2);
+      const issuesPct = formatNumber(m.issuesDelta * 100, 2);
+      const basePct = formatNumber(m.baseDelta * 100, 2);
+      const adjustedPct = formatNumber(m.adjustedDelta * 100, 2);
+      const finalPct = formatNumber(m.marginDelta * 100, 2);
+
+      // Use local dataURL if uploaded by user; otherwise crisp monogram badge (prevents CORS taint in html2canvas)
+      const avatarHtml = state.customPhotoDataUrl
+        ? `<img src="${state.customPhotoDataUrl}" alt="CFO" style="width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:top;border:2px solid #eab840;display:block;" />`
+        : `<div style="width:54px;height:54px;border-radius:10px;background:#132445;border:2px solid #eab840;color:#f4d378;font-weight:700;font-size:16px;line-height:50px;text-align:center;letter-spacing:1px;">CFO</div>`;
+
+      const selectedIssuesRows =
+        m.selectedIssueObjects.length > 0
+          ? m.selectedIssueObjects
+              .map(
+                (iss) => `
+              <tr>
+                <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;font-size:10.5px;color:#1e293b;">• ${iss.label}</td>
+                <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;font-size:10.5px;color:#047857;font-weight:700;text-align:right;white-space:nowrap;">+${formatNumber(iss.weight * 100, 2)} п.п.</td>
+              </tr>`
+              )
+              .join('')
+          : `<tr><td colspan="2" style="padding:6px 8px;font-size:10.5px;color:#475569;">Комплексная настройка управленческого учета (0,00 п.п.)</td></tr>`;
+
+      const featuresHtml = m.pkg.features
+        .map(
+          (feat) =>
+            `<div style="font-size:10px;color:#1e293b;margin-bottom:3.5px;line-height:1.35;"><span style="color:#047857;font-weight:700;margin-right:5px;">✓</span>${feat}</div>`
+        )
+        .join('');
+
+      const roadmapCells = CONFIG.roadmapStages
+        .map(
+          (st) => `
+          <td style="width:33.33%;vertical-align:top;padding:0 4px;">
+            <div style="background:#f8fafc;border:1px solid #cbd5e1;border-top:3px solid #091328;border-radius:8px;padding:8px 9px;">
+              <div style="font-size:9px;color:#047857;font-weight:700;text-transform:uppercase;margin-bottom:2px;">Этап 0${st.stage} • ${st.period}</div>
+              <div style="font-size:10.5px;color:#091328;font-weight:700;margin-bottom:3px;line-height:1.25;">${st.title}</div>
+              <div style="font-size:9.5px;color:#334155;line-height:1.35;">${st.outcome}</div>
+            </div>
+          </td>`
+        )
+        .join('');
+
+      const emailContactPart = CONFIG.cfo.email
+        ? `&nbsp;&nbsp;•&nbsp;&nbsp;Email: <strong style="color:#091328;">${CONFIG.cfo.email}</strong>`
+        : '';
+
+      return `
+        <div style="width:720px;box-sizing:border-box;background:#ffffff;color:#0f172a;font-family:Inter,Arial,sans-serif;padding:0;">
+          <!-- Dark Navy Executive Header Banner -->
+          <div style="background:#091328;color:#ffffff;padding:16px 20px;border-radius:10px;border-bottom:3px solid #eab840;margin-bottom:12px;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:66px;vertical-align:middle;">${avatarHtml}</td>
+                <td style="vertical-align:middle;padding-left:6px;">
+                  <div style="font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#7dd3fc;font-weight:600;">Коммерческое предложение • Частный CFO</div>
+                  <div style="font-size:16px;font-weight:700;color:#f4d378;margin-top:2px;">${CONFIG.cfo.fullName}</div>
+                  <div style="font-size:10.5px;color:#e0f2fe;margin-top:2px;">${companyLine}</div>
+                </td>
+                <td style="vertical-align:middle;text-align:right;font-size:10px;color:#bae6fd;white-space:nowrap;">
+                  <div style="color:#7dd3fc;">Дата расчета</div>
+                  <div style="font-weight:600;color:#ffffff;margin-top:2px;">${todayStr}</div>
+                  <div style="color:#34d399;font-weight:700;margin-top:3px;">${CONFIG.cfo.phoneDisplay}</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Value Chain Headline -->
+          <div style="margin-bottom:10px;padding:0 2px;">
+            <div style="font-size:14px;font-weight:700;color:#091328;line-height:1.3;">
+              Автоматизация управленческого учета и сопровождение частного CFO
+            </div>
+            <div style="font-size:10px;color:#475569;margin-top:2px;">
+              Автоматизация учета → Оперативность и точность данных → Качество управленческих решений → Системный рост рентабельности
+            </div>
+          </div>
+
+          <!-- Key KPI Summary Cards -->
+          <table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:0 -8px 12px -8px;">
+            <tr>
+              <td style="width:38%;vertical-align:top;background:#091328;border:1.5px solid #eab840;border-radius:9px;padding:10px 12px;">
+                <div style="font-size:9px;color:#bae6fd;text-transform:uppercase;letter-spacing:0.5px;">Годовой экономический эффект</div>
+                <div style="font-size:19px;font-weight:700;color:#34d399;margin-top:3px;">+${formatRublesCompact(m.annualUpsideRub)}</div>
+                <div style="font-size:9.5px;color:#f0f7ff;margin-top:2px;">Ориентир: +${formatRublesCompact(m.monthlyUpsideRub)}/мес</div>
+              </td>
+              <td style="width:31%;vertical-align:top;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;">
+                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Прирост рентабельности</div>
+                <div style="font-size:18px;font-weight:700;color:#047857;margin-top:3px;">+${finalPct} п.п.</div>
+                <div style="font-size:9.5px;color:#334155;margin-top:2px;">Коэф. ×${kIndFmt} • Потолок ${capFmt}%</div>
+              </td>
+              <td style="width:31%;vertical-align:top;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;">
+                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Прогноз ROI (12 мес.)</div>
+                <div style="font-size:18px;font-weight:700;color:#047857;margin-top:3px;">${Math.round(m.roiPct)}%</div>
+                <div style="font-size:9.5px;color:#334155;margin-top:2px;">к пакету ${formatNumber(m.pkg.price / 1000, 0)} тыс. ₽/мес</div>
+              </td>
+            </tr>
+          </table>
+
+          <!-- Section 1: Input Parameters & Step-by-Step Profit Growth Formula -->
+          <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:11px 13px;margin-bottom:12px;">
+            <div style="font-size:11px;font-weight:700;color:#091328;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:8px;border-bottom:1px solid #e2e8f0;padding-bottom:4px;">
+              1. Исходные параметры и формула расчета прироста прибыли
+            </div>
+
+            <table style="width:100%;border-collapse:separate;border-spacing:6px 0;margin:0 -6px 8px -6px;">
+              <tr>
+                <td style="width:33.33%;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
+                  <div style="font-size:9px;color:#64748b;">Годовая выручка</div>
+                  <div style="font-size:12.5px;font-weight:700;color:#047857;margin-top:2px;">${formatRevenueShort(state.revenueMln)}/год</div>
+                </td>
+                <td style="width:33.33%;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
+                  <div style="font-size:9px;color:#64748b;">Отрасль и множитель</div>
+                  <div style="font-size:11px;font-weight:700;color:#091328;margin-top:2px;">${m.industry.label} (<span style="color:#047857;">×${kIndFmt}</span>)</div>
+                </td>
+                <td style="width:33.33%;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
+                  <div style="font-size:9px;color:#64748b;">Текущий лаг отчетности</div>
+                  <div style="font-size:11px;font-weight:700;color:#091328;margin-top:2px;">${m.lag.label} (<span style="color:#047857;">+${lagPct}%</span>)</div>
+                </td>
+              </tr>
+            </table>
+
+            <div style="font-size:9.5px;font-weight:600;color:#475569;margin-bottom:4px;">Выбранные зоны потерь управляемости (дифференцированные веса):</div>
+            <table style="width:100%;border-collapse:collapse;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;margin-bottom:8px;">
+              ${selectedIssuesRows}
+            </table>
+
+            <!-- Transparent Step-by-Step Formula Box -->
+            <div style="background:#eef2ff;border:1px solid #c7d2fe;border-radius:7px;padding:8px 10px;font-size:9.8px;color:#1e293b;line-height:1.45;">
+              <div style="font-weight:700;color:#091328;margin-bottom:3px;">Пошаговый расчет образования прироста прибыли:</div>
+              <div><strong>Шаг А (База потерь):</strong> Лаг отчетности (<strong style="color:#047857;">+${lagPct}%</strong>) + Сумма весов выбранных зон (<strong style="color:#047857;">+${issuesPct}%</strong>) = <strong>${basePct}%</strong></div>
+              <div><strong>Шаг Б (Отраслевая поправка):</strong> ${basePct}% × Отраслевой коэф. <strong>${kIndFmt}</strong> = ${adjustedPct}%${m.isCapped ? ` (ограничено консервативным потолком отрасли <strong>${capFmt}%</strong>)` : ` (в пределах потолка отрасли ${capFmt}%)`} → Итоговый прирост рентабельности <strong style="color:#047857;">ΔM = +${finalPct} п.п.</strong></div>
+              <div><strong>Шаг В (Денежный эффект):</strong> Годовая выручка <strong>${formatRevenueShort(state.revenueMln)}</strong> × <strong>${finalPct}%</strong> = <strong style="color:#047857;">+${formatRublesCompact(m.annualUpsideRub)}/год</strong> (или <strong style="color:#047857;">+${formatRublesCompact(m.monthlyUpsideRub)}/мес</strong>)</div>
+              <div><strong>Шаг Г (Окупаемость ROI):</strong> (${formatRublesCompact(m.annualUpsideRub)} − ${formatRublesCompact(m.annualPkgCostRub)}) / ${formatRublesCompact(m.annualPkgCostRub)} × 100% = <strong style="color:#047857;">${Math.round(m.roiPct)}%</strong></div>
+              <div style="color:#475569;margin-top:3px;font-size:9px;"><em>Обоснование коэффициента (${m.industry.label}):</em> ${m.industry.coeffNote}</div>
+            </div>
+          </div>
+
+          <!-- Section 2 & 3: Selected Package & 12-Month Economy -->
+          <table style="width:100%;border-collapse:separate;border-spacing:10px 0;margin:0 -10px 12px -10px;">
+            <tr>
+              <td style="width:54%;vertical-align:top;background:#ffffff;border:1.5px solid #d49d27;border-radius:9px;padding:11px 13px;">
+                <div style="font-size:9px;color:#8c6112;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;">2. Выбранный формат сопровождения</div>
+                <div style="font-size:13.5px;font-weight:700;color:#091328;margin-top:2px;">${m.pkg.name}</div>
+                <div style="font-size:16px;font-weight:700;color:#047857;margin:3px 0 5px;">${m.pkg.priceDisplay} <span style="font-size:10px;color:#64748b;font-weight:400;">/ мес (${formatRublesCompact(m.annualPkgCostRub)}/год)</span></div>
+                <div style="font-size:9.5px;color:#475569;margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">${m.pkg.involvement}</div>
+                ${featuresHtml}
+              </td>
+              <td style="width:46%;vertical-align:top;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:11px 13px;">
+                <div style="font-size:9px;color:#091328;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:7px;">3. Экономика владения (12 мес.)</div>
+                <table style="width:100%;border-collapse:collapse;font-size:10px;margin-bottom:8px;">
+                  <tr>
+                    <td style="padding:3.5px 0;color:#475569;border-bottom:1px solid #e2e8f0;">Штатный CFO (оклад net):</td>
+                    <td style="padding:3.5px 0;color:#0f172a;font-weight:600;text-align:right;border-bottom:1px solid #e2e8f0;">${formatNumber(m.inhouseNetMonthly / 1000, 0)} тыс. ₽/мес</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:3.5px 0;color:#475569;border-bottom:1px solid #e2e8f0;">Налоги на ФОТ (43%) + подбор:</td>
+                    <td style="padding:3.5px 0;color:#0f172a;font-weight:600;text-align:right;border-bottom:1px solid #e2e8f0;">${formatRublesCompact(m.inhouseTaxAnnual + m.inhouseHiringCost)}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:3.5px 0;color:#091328;font-weight:700;border-bottom:1px solid #cbd5e1;">Итого штатный CFO / год:</td>
+                    <td style="padding:3.5px 0;color:#091328;font-weight:700;text-align:right;border-bottom:1px solid #cbd5e1;">${formatRublesCompact(m.inhouseTotalAnnual)}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:4.5px 0;color:#047857;font-weight:700;">Частный CFO (0 ₽ налогов):</td>
+                    <td style="padding:4.5px 0;color:#047857;font-weight:700;text-align:right;">${formatRublesCompact(m.annualPkgCostRub)}</td>
+                  </tr>
+                </table>
+                <div style="background:#ecfdf5;border:1.5px solid #10b981;border-radius:8px;padding:8px 10px;">
+                  <div style="font-size:9px;color:#065f46;font-weight:700;text-transform:uppercase;">Прямая экономия бюджета / год</div>
+                  <div style="font-size:16px;font-weight:700;color:#047857;margin-top:2px;">${formatRublesCompact(m.annualBudgetSavings)}</div>
+                </div>
+              </td>
+            </tr>
+          </table>
+
+          <!-- Section 4: 90-Day Roadmap -->
+          <div style="margin-bottom:11px;">
+            <div style="font-size:10.5px;font-weight:700;color:#091328;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:6px;">
+              4. Дорожная карта внедрения (90 дней) • Срок закрытия: ${m.lag.shiftText}
+            </div>
+            <table style="width:100%;border-collapse:collapse;margin:0 -4px;">
+              <tr>${roadmapCells}</tr>
+            </table>
+          </div>
+
+          <!-- Footer Contacts -->
+          <div style="border-top:2px solid #091328;padding-top:8px;font-size:9.5px;color:#334155;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td><strong style="color:#091328;">${CONFIG.cfo.fullName}</strong> • NDA и доступ строго Read-Only</td>
+                <td style="text-align:right;">Тел: <strong style="color:#047857;">${CONFIG.cfo.phoneDisplay}</strong>&nbsp;&nbsp;•&nbsp;&nbsp;Telegram: <strong style="color:#091328;">@FinDir_EVA</strong>${emailContactPart}</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * Generates and directly downloads a crisp, legible .pdf file via html2pdf.js
+     * Resets scroll to (0,0) and captures a clean light A4 sheet to eliminate dark-background blank pages.
+     */
+    async function downloadCalculationPdf() {
+      const m = computeModel();
+      const btnIds = ['headerPrintBtn', 'ctaPrintBtn'];
+      const savedScrollY = window.scrollY || window.pageYOffset || 0;
+      const htmlEl = document.documentElement;
+      const prevScrollBehavior = htmlEl.style.scrollBehavior;
+      let pdfHost = null;
+
+      btnIds.forEach((id) => {
+        const b = document.getElementById(id);
+        if (b) {
+          b.disabled = true;
+          b.classList.add('opacity-60', 'cursor-wait');
+        }
+      });
+
+      showToast('Формируем PDF-документ с расчетами и формулами...');
+
+      try {
+        if (typeof window.html2pdf === 'undefined') {
+          throw new Error('html2pdf library unavailable');
+        }
+
+        // Disable smooth scrolling and jump instantly to (0, 0) so html2canvas captures exact coordinates
+        htmlEl.style.scrollBehavior = 'auto';
+        window.scrollTo(0, 0);
+
+        // Mount dedicated white A4 capture host at exact document origin (0, 0)
+        pdfHost = document.createElement('div');
+        pdfHost.style.position = 'absolute';
+        pdfHost.style.top = '0';
+        pdfHost.style.left = '0';
+        pdfHost.style.width = '760px';
+        pdfHost.style.padding = '20px';
+        pdfHost.style.backgroundColor = '#ffffff';
+        pdfHost.style.zIndex = '99990';
+        pdfHost.style.boxSizing = 'border-box';
+        pdfHost.innerHTML = buildPdfTemplateHtml(m);
+        document.body.appendChild(pdfHost);
+
+        // Allow layout and paint to settle before canvas capture
+        await new Promise((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve, 150)))
+        );
+
+        const pdfContent = pdfHost.firstElementChild;
+        const filename = `KP_CFO_Afanaseva_${state.revenueMln}mln.pdf`;
+        const opt = {
+          margin: [8, 8, 8, 8],
+          filename: filename,
+          image: { type: 'jpeg', quality: 0.98 },
+          html2canvas: {
+            scale: 2,
+            useCORS: true,
+            allowTaint: false,
+            backgroundColor: '#ffffff',
+            scrollX: 0,
+            scrollY: 0,
+            windowWidth: 800,
+            logging: false,
+          },
+          jsPDF: {
+            unit: 'mm',
+            format: 'a4',
+            orientation: 'portrait',
+          },
+          pagebreak: { mode: ['css', 'legacy'] },
+        };
+
+        await window.html2pdf().set(opt).from(pdfContent).save();
+        showToast(`PDF-файл ${filename} успешно скачан`);
+      } catch (err) {
+        console.error('Direct PDF generation failed:', err);
+        showToast('Переключаемся на системную печать PDF...');
+        try {
+          window.print();
+        } catch (printErr) {
+          console.error('Print fallback error:', printErr);
+        }
+      } finally {
+        if (pdfHost && pdfHost.parentNode) {
+          pdfHost.parentNode.removeChild(pdfHost);
+        }
+        window.scrollTo(0, savedScrollY);
+        htmlEl.style.scrollBehavior = prevScrollBehavior;
+
+        btnIds.forEach((id) => {
+          const b = document.getElementById(id);
+          if (b) {
+            b.disabled = false;
+            b.classList.remove('opacity-60', 'cursor-wait');
+          }
+        });
+      }
+    }
+
+    function syncBuilderModalFields() {
+      const compIn = document.getElementById('builderCompanyInput');
+      const revIn = document.getElementById('builderRevInput');
+      const pkgSel = document.getElementById('builderPkgSelect');
+      const urlOut = document.getElementById('builderGeneratedUrl');
+
+      if (compIn && document.activeElement !== compIn) compIn.value = state.companyName;
+      if (revIn && document.activeElement !== revIn) revIn.value = state.revenueMln;
+      if (pkgSel) pkgSel.value = String(state.selectedPackageId);
+      if (urlOut) urlOut.value = buildShareableUrl();
+    }
+
+    /**
+     * Master render loop
+     */
+    function renderAll() {
+      const model = computeModel();
+      renderPersonalization();
+      renderCalculatorInputs();
+      renderCalculatorOutput(model);
+      renderRoadmap();
+      renderDemoDashboard(model);
+      renderRolesSection();
+      renderEconomySection(model);
+      renderPackages(model);
+      renderMessengerLinks(model);
+      syncBuilderModalFields();
+    }
+
+    /**
+     * =========================================================================
+     * 6. URL STATE INITIALIZATION
+     * =========================================================================
+     */
+    function loadStateFromUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+
+        const company = params.get('company');
+        if (company) state.companyName = company.slice(0, 120);
+
+        const rev = Number(params.get('rev'));
+        if (!Number.isNaN(rev) && rev >= CONFIG.math.minRevenueMln && rev <= CONFIG.math.maxRevenueMln) {
+          state.revenueMln = Math.round(rev / 10) * 10;
+        }
+
+        const ind = params.get('ind');
+        if (ind && CONFIG.industries.some((i) => i.id === ind)) {
+          state.industryId = ind;
+        }
+
+        const lag = params.get('lag');
+        if (lag && CONFIG.lags.some((l) => l.id === lag)) {
+          state.lagId = lag;
+        }
+
+        const pkg = Number(params.get('pkg'));
+        if (pkg && CONFIG.packages.some((p) => p.id === pkg)) {
+          state.selectedPackageId = pkg;
+          state.packageManuallyChosen = true;
+        }
+
+        const issuesParam = params.get('issues');
+        if (issuesParam !== null) {
+          const validIds = issuesParam
+            .split(',')
+            .filter((id) => CONFIG.issues.some((iss) => iss.id === id));
+          state.selectedIssues = validIds;
+        }
+
+        if (params.get('mode') === 'builder') {
+          openBuilderModal();
+        }
+      } catch (err) {
+        console.warn('URL parse fallback:', err);
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 7. EVENT LISTENERS & INTERACTIONS
+     * =========================================================================
+     */
+    function openBuilderModal() {
+      const modal = document.getElementById('builderModal');
+      if (!modal) return;
+      syncBuilderModalFields();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBuilderModal() {
+      const modal = document.getElementById('builderModal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function setupEvents() {
+      // Revenue slider & manual input
+      const slider = document.getElementById('revenueSlider');
+      const numInput = document.getElementById('revenueNumberInput');
+
+      if (slider) {
+        slider.addEventListener('input', (e) => {
+          state.revenueMln = Number(e.target.value);
+          state.packageManuallyChosen = false;
+          renderAll();
+        });
+      }
+
+      if (numInput) {
+        numInput.addEventListener('input', (e) => {
+          const raw = Number(e.target.value);
+          if (!Number.isNaN(raw) && raw >= CONFIG.math.minRevenueMln && raw <= CONFIG.math.maxRevenueMln) {
+            state.revenueMln = raw;
+            state.packageManuallyChosen = false;
+            renderAll();
+          }
+        });
+        numInput.addEventListener('blur', (e) => {
+          let clamped = Number(e.target.value);
+          if (Number.isNaN(clamped) || clamped < CONFIG.math.minRevenueMln) clamped = CONFIG.math.minRevenueMln;
+          if (clamped > CONFIG.math.maxRevenueMln) clamped = CONFIG.math.maxRevenueMln;
+          state.revenueMln = clamped;
+          renderAll();
+        });
+      }
+
+      // Quick revenue presets
+      document.querySelectorAll('.rev-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.revenueMln = Number(btn.dataset.revPreset);
+          state.packageManuallyChosen = false;
+          renderAll();
+        });
+      });
+
+      // Delegated clicks for dynamically rendered elements
+      document.addEventListener('click', (e) => {
+        const indBtn = e.target.closest('.industry-btn');
+        if (indBtn) {
+          state.industryId = indBtn.dataset.industryId;
+          renderAll();
+          return;
+        }
+
+        const lagBtn = e.target.closest('.lag-btn');
+        if (lagBtn) {
+          state.lagId = lagBtn.dataset.lagId;
+          renderAll();
+          return;
+        }
+
+        const issueBtn = e.target.closest('.issue-btn');
+        if (issueBtn) {
+          const id = issueBtn.dataset.issueId;
+          if (state.selectedIssues.includes(id)) {
+            state.selectedIssues = state.selectedIssues.filter((item) => item !== id);
+          } else {
+            state.selectedIssues.push(id);
+          }
+          renderAll();
+          return;
+        }
+
+        const dashTabBtn = e.target.closest('.dash-tab-btn');
+        if (dashTabBtn) {
+          state.activeDashTab = dashTabBtn.dataset.dashTab;
+          renderDemoDashboard(computeModel());
+          return;
+        }
+
+        const roleTabBtn = e.target.closest('.role-tab-btn');
+        if (roleTabBtn) {
+          state.activeRoleId = roleTabBtn.dataset.roleId;
+          renderRolesSection();
+          return;
+        }
+
+        const pkgCard = e.target.closest('.package-card');
+        if (pkgCard) {
+          state.selectedPackageId = Number(pkgCard.dataset.packageId);
+          state.packageManuallyChosen = true;
+          renderAll();
+          showToast('Формат работы обновлен — ROI и экономика пересчитаны');
+          return;
+        }
+      });
+
+      // Methodology accordion toggle
+      const methBtn = document.getElementById('toggleMethodologyBtn');
+      const methBody = document.getElementById('methodologyBody');
+      const methChev = document.getElementById('methodologyChevron');
+      if (methBtn && methBody) {
+        methBtn.addEventListener('click', () => {
+          const isHidden = methBody.classList.toggle('hidden');
+          if (methChev) {
+            methChev.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+          }
+        });
+      }
+
+      // Local CFO portrait file upload
+      const photoFileInput = document.getElementById('cfoPhotoFileInput');
+      if (photoFileInput) {
+        photoFileInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            if (ev.target && ev.target.result) {
+              state.customPhotoDataUrl = String(ev.target.result);
+              applyCfoPhotoSrc(state.customPhotoDataUrl);
+              showToast('Фотография CFO загружена в макет и готова к печати PDF');
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // Direct PDF download buttons (Header & Final CTA)
+      ['headerPrintBtn', 'ctaPrintBtn'].forEach((id) => {
+        const btn = document.getElementById(id);
+        if (btn) {
+          btn.addEventListener('click', () => {
+            downloadCalculationPdf();
+          });
+        }
+      });
+
+      // Copy summary text & shareable link
+      const copySummaryBtn = document.getElementById('copySummaryTextBtn');
+      if (copySummaryBtn) {
+        copySummaryBtn.addEventListener('click', () => {
+          copyTextToClipboard(buildSummaryMessage(computeModel()), 'Текст расчета скопирован');
+        });
+      }
+
+      const copyShareBtn = document.getElementById('copyShareLinkBtn');
+      if (copyShareBtn) {
+        copyShareBtn.addEventListener('click', () => {
+          copyTextToClipboard(buildShareableUrl(), 'Ссылка с вашими параметрами скопирована');
+        });
+      }
+
+      // Builder Modal Controls
+      const openBtn = document.getElementById('openBuilderBtn');
+      const closeBtn = document.getElementById('closeBuilderBtn');
+      const modal = document.getElementById('builderModal');
+
+      if (openBtn) openBtn.addEventListener('click', openBuilderModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeBuilderModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeBuilderModal();
+        });
+      }
+
+      const builderCompanyInput = document.getElementById('builderCompanyInput');
+      const builderRevInput = document.getElementById('builderRevInput');
+      const builderPkgSelect = document.getElementById('builderPkgSelect');
+      const builderCopyUrlBtn = document.getElementById('builderCopyUrlBtn');
+
+      if (builderCompanyInput) {
+        builderCompanyInput.addEventListener('input', (e) => {
+          state.companyName = e.target.value;
+          renderPersonalization();
+          renderMessengerLinks(computeModel());
+          syncBuilderModalFields();
+        });
+      }
+
+      if (builderRevInput) {
+        builderRevInput.addEventListener('input', (e) => {
+          const val = Number(e.target.value);
+          if (!Number.isNaN(val) && val >= CONFIG.math.minRevenueMln && val <= CONFIG.math.maxRevenueMln) {
+            state.revenueMln = val;
+            state.packageManuallyChosen = false;
+            renderAll();
+          }
+        });
+      }
+
+      if (builderPkgSelect) {
+        builderPkgSelect.addEventListener('change', (e) => {
+          state.selectedPackageId = Number(e.target.value);
+          state.packageManuallyChosen = true;
+          renderAll();
+        });
+      }
+
+      if (builderCopyUrlBtn) {
+        builderCopyUrlBtn.addEventListener('click', () => {
+          copyTextToClipboard(buildShareableUrl(), 'Персональная ссылка для клиента скопирована');
+        });
+      }
+
+      // CRM Lead Form Submission
+      const crmForm = document.getElementById('crmLeadForm');
+      const successPanel = document.getElementById('crmSuccessPanel');
+      const payloadPreview = document.getElementById('crmPayloadPreview');
+      const resetBtn = document.getElementById('crmResetBtn');
+
+      if (crmForm) {
+        crmForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const m = computeModel();
+          const submitBtn = document.getElementById('crmSubmitBtn');
+
+          const payload = {
+            lead_source: 'interactive_cfo_kp',
+            timestamp: new Date().toISOString(),
+            client: {
+              name: document.getElementById('leadName').value.trim(),
+              contact: document.getElementById('leadContact').value.trim(),
+              company: document.getElementById('leadCompany').value.trim() || state.companyName.trim() || null,
+              preferred_channel: document.getElementById('leadChannel').value,
+              comment: document.getElementById('leadComment').value.trim() || null,
+            },
+            calculator_context: {
+              annual_revenue_mln_rub: state.revenueMln,
+              industry: m.industry.label,
+              industry_multiplier: m.industry.kInd,
+              industry_margin_cap_pp: Number((m.industry.maxCap * 100).toFixed(1)),
+              reporting_lag: m.lag.label,
+              selected_issues: m.selectedIssueObjects.map((i) => ({
+                tag: i.tag,
+                weight_pp: Number((i.weight * 100).toFixed(2)),
+              })),
+              estimated_margin_delta_pp: Number((m.marginDelta * 100).toFixed(2)),
+              estimated_profit_upside_mln_rub: Number((m.annualUpsideRub / 1_000_000).toFixed(2)),
+              selected_package: m.pkg.name,
+              package_price_rub: m.pkg.price,
+              projected_roi_pct: Math.round(m.roiPct),
+            },
+          };
+
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-70');
+          }
+
+          try {
+            if (CONFIG.crmWebhookUrl) {
+              await fetch(CONFIG.crmWebhookUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+              });
+            }
+
+            if (payloadPreview) {
+              payloadPreview.textContent = JSON.stringify(payload, null, 2);
+            }
+            crmForm.classList.add('hidden');
+            if (successPanel) successPanel.classList.remove('hidden');
+            showToast('Заявка сформирована и готова к передаче в CRM');
+          } catch (err) {
+            console.error('CRM submit error:', err);
+            showToast('Ошибка отправки в Webhook — используйте кнопку Telegram');
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.classList.remove('opacity-70');
+            }
+          }
+        });
+      }
+
+      if (resetBtn && crmForm && successPanel) {
+        resetBtn.addEventListener('click', () => {
+          crmForm.reset();
+          successPanel.classList.add('hidden');
+          crmForm.classList.remove('hidden');
+        });
+      }
+
+      // Sticky ROI bar visibility on scroll
+      const stickyBar = document.getElementById('stickyRoiBar');
+      const heroSection = document.getElementById('hero');
+      if (stickyBar && heroSection) {
+        window.addEventListener(
+          'scroll',
+          () => {
+            const heroBottom = heroSection.getBoundingClientRect().bottom;
+            if (heroBottom < 80) {
+              stickyBar.classList.remove('translate-y-full');
+              stickyBar.classList.add('translate-y-0');
+            } else {
+              stickyBar.classList.add('translate-y-full');
+              stickyBar.classList.remove('translate-y-0');
+            }
+          },
+          { passive: true }
+        );
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 8. BOOTSTRAP APPLICATION
+     * =========================================================================
+     */
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        tryLoadPinterestPortrait(CONFIG.cfo.defaultPinterestPinId);
+      } catch (photoErr) {
+        console.warn('Portrait loader skipped:', photoErr);
+      }
+      try {
+        loadStateFromUrl();
+        setupEvents();
+        renderAll();
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    });
+  </script>
+</body>
+</html>
