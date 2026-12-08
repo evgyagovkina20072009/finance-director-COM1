@@ -223,7 +223,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
       <div class="flex items-center gap-4 sm:gap-8 overflow-x-auto">
         <div class="shrink-0">
-          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Потенциал прибыли / год</p>
+          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Условный эффект / год</p>
           <p class="text-sm sm:text-base font-bold text-emerald-400 tabular-nums" id="stickyUpside">+0 млн ₽</p>
         </div>
         <div class="h-7 w-px bg-navy-700 shrink-0 hidden sm:block"></div>
@@ -233,7 +233,7 @@
         </div>
         <div class="h-7 w-px bg-navy-700 shrink-0 hidden md:block"></div>
         <div class="shrink-0 hidden md:block">
-          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Прогноз ROI (12 мес.)</p>
+          <p class="text-[11px] uppercase tracking-wider text-sky-300/80">Условный ROI (12 мес.)</p>
           <p class="text-sm font-bold text-emerald-400 tabular-nums" id="stickyRoi">0%</p>
         </div>
       </div>
@@ -428,7 +428,7 @@
             Модель управляемости и потенциала рентабельности
           </h2>
           <p class="text-sm sm:text-base text-sky-100/85 mt-2 leading-relaxed">
-            Задайте базовые параметры вашей компании. Модель консервативно оценит потенциал прироста чистой прибыли с учетом специфики вашей отрасли, текущего лага отчетности и весов ключевых зон потерь управляемости.
+            Выберите отрасль, чтобы получить ориентир затрат и прибыли от продаж. Экономический эффект от устранения проблем пока показан как условный сценарий: коэффициенты диагностики ещё требуют проверки.
           </p>
         </div>
 
@@ -494,11 +494,21 @@
                 <label class="block text-sm font-semibold text-gold-300">
                   2. Отрасль деятельности
                 </label>
-                <span class="text-[11px] text-sky-300/80">Влияет на отраслевой коэффициент и потолок эффекта</span>
+                <span class="text-[11px] text-sky-300/80">Рентабельность продаж к совокупным затратам • 2025</span>
               </div>
-              <div id="industryGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-                <!-- Rendered via JS -->
-              </div>
+              <div id="industryGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" role="group" aria-label="Отрасль деятельности"></div>
+              <div id="industryBenchmark" class="rounded-xl border border-navy-700 bg-navy-900 p-3 text-xs text-sky-100 space-y-2" aria-live="polite"></div>
+              <details class="rounded-xl border border-navy-700 bg-navy-900/70 p-3">
+                <summary class="cursor-pointer text-sm font-medium text-gold-300">Справочник № 1. Отраслевая рентабельность</summary>
+                <div class="mt-3 overflow-x-auto">
+                  <p class="text-xs text-sky-200 mb-2">Прибыль от продаж / (себестоимость + коммерческие и управленческие расходы) × 100%. Ориентир, не норматив и не гарантия прибыли.</p>
+                  <table class="w-full text-left text-xs">
+                    <thead class="text-gold-300"><tr><th class="py-2 pr-2">Отрасль / ОКВЭД</th><th class="py-2 pr-2">R</th><th class="py-2">Источник</th></tr></thead>
+                    <tbody id="industryReferenceRows"></tbody>
+                  </table>
+                  <p class="mt-2 text-[11px] text-sky-300">* Предварительные ориентиры: замещающие данные или несопоставимая пока методика; не точная статистика по выбранной категории.</p>
+                </div>
+              </details>
             </div>
 
             <hr class="border-navy-700" />
@@ -542,7 +552,7 @@
               <div class="flex items-center justify-between gap-2 border-b border-navy-700 pb-4">
                 <div>
                   <p class="text-[11px] font-semibold uppercase tracking-widest text-gold-300">Аналитическое резюме</p>
-                  <p class="text-xs text-sky-200 mt-0.5" id="calcIndustryBadge">Отрасль: Производство (×1,00)</p>
+                  <p class="text-xs text-sky-200 mt-0.5" id="calcIndustryBadge">Отрасль: Производство (13,4%)</p>
                 </div>
                 <span class="px-2.5 py-1 rounded-md bg-navy-800 border border-emerald-500/40 text-xs font-semibold text-emerald-400 tabular-nums" id="calcRevenueBadge">
                   450 млн ₽/год
@@ -551,7 +561,7 @@
 
               <!-- Primary Metric: Annual Economic Effect -->
               <div>
-                <p class="text-xs text-sky-200/85">Оценочный годовой экономический эффект</p>
+                <p class="text-xs text-sky-200/85">Условный годовой экономический эффект</p>
                 <div class="flex items-baseline gap-2.5 mt-1">
                   <span id="outAnnualUpside" class="text-3xl sm:text-4xl font-bold tracking-tight text-emerald-400 tabular-nums">
                     +7,9 млн ₽
@@ -559,19 +569,19 @@
                   <span class="text-xs text-sky-300">/ год</span>
                 </div>
                 <p class="text-xs text-sky-100 mt-1.5 tabular-nums">
-                  Ориентир прироста чистой прибыли: <strong id="outMonthlyUpside" class="text-emerald-300">+656 тыс. ₽/мес</strong>
+                  Условный эффект в месяц: <strong id="outMonthlyUpside" class="text-emerald-300">+656 тыс. ₽/мес</strong>
                 </p>
               </div>
 
               <!-- Secondary Metrics Grid -->
               <div class="grid grid-cols-2 gap-3">
                 <div class="p-3.5 rounded-xl bg-navy-850 border border-navy-700">
-                  <p class="text-[11px] text-sky-200/80">Прирост рентабельности</p>
+                  <p class="text-[11px] text-sky-200/80">Условный прирост маржи к выручке</p>
                   <p id="outMarginDelta" class="text-lg sm:text-xl font-bold text-emerald-400 mt-1 tabular-nums">+1,75 п.п.</p>
-                  <p id="outCapNote" class="text-[11px] text-sky-300/70 mt-0.5 tabular-nums">потолок отрасли: 3,0%</p>
+                  <p id="outCapNote" class="text-[11px] text-sky-300/70 mt-0.5 tabular-nums">Рабочий сценарий, веса не подтверждены</p>
                 </div>
                 <div class="p-3.5 rounded-xl bg-navy-850 border border-navy-700">
-                  <p class="text-[11px] text-sky-200/80">Прогноз ROI (12 мес.)</p>
+                  <p class="text-[11px] text-sky-200/80">Условный ROI (12 мес.)</p>
                   <p id="outRoi" class="text-lg sm:text-xl font-bold text-emerald-400 mt-1 tabular-nums">185%</p>
                   <p id="outRoiPkgNote" class="text-[11px] text-sky-300/75 mt-0.5 truncate">к пакету 350 тыс. ₽/мес</p>
                 </div>
@@ -1362,92 +1372,251 @@
         hiringMonthsEquivalent: 1.5, // Recruiting + onboarding cost
       },
 
-      // Industries with tailored margin benchmarks, industry multipliers (kInd) and individual caps (maxCap)
+      // Справочник № 1: рентабельность продаж к совокупным затратам, 2025 год.
       industries: [
         {
-          id: 'prod',
-          label: 'Производство',
-          baseNetMargin: 0.11,
-          kInd: 1.00,
-          maxCap: 0.030, // 3.0% ceiling
-          coeffNote: 'Эталонный баланс затрат: экономия за счет контроля себестоимости, закупок сырья, НЗП и загрузки мощностей.',
-          focus: 'Контроль производственной себестоимости, загрузка мощностей, оборачиваемость сырья и незавершенного производства.',
-          lines: [
-            { name: 'Серийная продукция', share: 0.56, margin: 0.24 },
-            { name: 'Индивидуальные заказы', share: 0.28, margin: 0.31 },
-            { name: 'Сопутствующий сервис', share: 0.16, margin: 0.14 },
-          ],
+          "id": "prod",
+          "label": "Производство",
+          "rate": 13.4,
+          "okved": "10–33",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Контроль производственной себестоимости, загрузка мощностей, оборачиваемость сырья и незавершенного производства.",
+          "lines": [
+            {
+              "name": "Серийная продукция",
+              "share": 0.56,
+              "margin": 0.24
+            },
+            {
+              "name": "Индивидуальные заказы",
+              "share": 0.28,
+              "margin": 0.31
+            },
+            {
+              "name": "Сопутствующий сервис",
+              "share": 0.16,
+              "margin": 0.14
+            }
+          ]
         },
         {
-          id: 'wholesale',
-          label: 'Опт / Дистрибуция',
-          baseNetMargin: 0.07,
-          kInd: 0.70,
-          maxCap: 0.020, // 2.0% ceiling
-          coeffNote: 'Учтена высокая доля закупочной стоимости товара (75–85% выручки): эффект достигается через оборачиваемость, дебиторку и матрицу SKU.',
-          focus: 'Управление дебиторской задолженностью, маржинальность по товарным матрицам, оборачиваемость склада и условия отсрочек.',
-          lines: [
-            { name: 'Федеральные сети', share: 0.48, margin: 0.16 },
-            { name: 'Региональный опт', share: 0.34, margin: 0.22 },
-            { name: 'Прямые контракты', share: 0.18, margin: 0.27 },
-          ],
+          "id": "build",
+          "label": "Строительство",
+          "rate": 9.3,
+          "okved": "41–43",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Пообъектный бюджет (план/факт), контроль сметной маржи, график финансирования субподрядчиков и защита от кассовых разрывов.",
+          "lines": [
+            {
+              "name": "Генподрядные объекты",
+              "share": 0.58,
+              "margin": 0.18
+            },
+            {
+              "name": "Спецработы и монтаж",
+              "share": 0.27,
+              "margin": 0.25
+            },
+            {
+              "name": "Проектирование",
+              "share": 0.15,
+              "margin": 0.32
+            }
+          ]
         },
         {
-          id: 'ecom',
-          label: 'E-commerce / Ритейл',
-          baseNetMargin: 0.09,
-          kInd: 0.85,
-          maxCap: 0.025, // 2.5% ceiling
-          coeffNote: 'Учтена узкая торговая маржа с высоким потенциалом возврата потерь в комиссиях площадок, логистике, возвратах и неликвиде.',
-          focus: 'Точная юнит-экономика по SKU и площадкам, контроль комиссий и логистики, предотвращение заморозки капитала в неликвиде.',
-          lines: [
-            { name: 'Маркетплейсы', share: 0.54, margin: 0.19 },
-            { name: 'Собственный e-com', share: 0.30, margin: 0.29 },
-            { name: 'Офлайн-точки', share: 0.16, margin: 0.21 },
-          ],
+          "id": "wholesale",
+          "label": "Оптовая торговля и дистрибуция",
+          "rate": 4.5,
+          "okved": "46",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Управление дебиторской задолженностью, маржинальность по товарным матрицам, оборачиваемость склада и условия отсрочек.",
+          "lines": [
+            {
+              "name": "Федеральные сети",
+              "share": 0.48,
+              "margin": 0.16
+            },
+            {
+              "name": "Региональный опт",
+              "share": 0.34,
+              "margin": 0.22
+            },
+            {
+              "name": "Прямые контракты",
+              "share": 0.18,
+              "margin": 0.27
+            }
+          ]
         },
         {
-          id: 'services',
-          label: 'Услуги / B2B',
-          baseNetMargin: 0.16,
-          kInd: 1.15,
-          maxCap: 0.035, // 3.5% ceiling
-          coeffNote: 'Высокая доля управляемого ФОТ и постоянных расходов: контроль проектной маржи и загрузки команды напрямую повышает чистую прибыль.',
-          focus: 'Рентабельность по проектам и клиентам, загрузка ключевого персонала, контроль ФОТ и кассового планирования по этапам.',
-          lines: [
-            { name: 'Регулярное сопровождение', share: 0.52, margin: 0.34 },
-            { name: 'Проектные внедрения', share: 0.33, margin: 0.26 },
-            { name: 'Консалтинг и аудит', share: 0.15, margin: 0.41 },
-          ],
+          "id": "retail",
+          "label": "Розничная торговля",
+          "rate": 5.8,
+          "okved": "47",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Контроль товарной маржи, запасов, скидок и операционных расходов.",
+          "lines": [
+            {
+              "name": "Основной ассортимент",
+              "share": 0.6,
+              "margin": 0.2
+            },
+            {
+              "name": "Дополнительный ассортимент",
+              "share": 0.3,
+              "margin": 0.25
+            },
+            {
+              "name": "Сопутствующие товары",
+              "share": 0.1,
+              "margin": 0.15
+            }
+          ]
         },
         {
-          id: 'build',
-          label: 'Строительство',
-          baseNetMargin: 0.10,
-          kInd: 1.05,
-          maxCap: 0.032, // 3.2% ceiling
-          coeffNote: 'Проектная специфика: пообъектный план-факт, контроль сметного перерасхода материалов и субподрядов дают повышенный возврат маржи.',
-          focus: 'Пообъектный бюджет (план/факт), контроль сметной маржи, график финансирования субподрядчиков и защита от кассовых разрывов.',
-          lines: [
-            { name: 'Генподрядные объекты', share: 0.58, margin: 0.18 },
-            { name: 'Спецработы и монтаж', share: 0.27, margin: 0.25 },
-            { name: 'Проектирование', share: 0.15, margin: 0.32 },
-          ],
+          "id": "hospitality",
+          "label": "Гостиницы и общепит",
+          "rate": 10.5,
+          "okved": "55–56",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Контроль себестоимости, загрузки, запасов и ФОТ.",
+          "lines": [
+            {
+              "name": "Основные услуги",
+              "share": 0.6,
+              "margin": 0.25
+            },
+            {
+              "name": "Дополнительные услуги",
+              "share": 0.25,
+              "margin": 0.3
+            },
+            {
+              "name": "Сопутствующие продажи",
+              "share": 0.15,
+              "margin": 0.2
+            }
+          ]
         },
         {
-          id: 'it',
-          label: 'IT / Разработка',
-          baseNetMargin: 0.18,
-          kInd: 1.20,
-          maxCap: 0.036, // 3.6% ceiling
-          coeffNote: 'Наивысшая базовая маржа: устранение простоев команд (bench), недооценки часов и ненормированного OpEx дает максимальный запас роста.',
-          focus: 'Экономика команд и часов (utilization), SaaS/подписочные метрики (LTV/CAC), R&D бюджетирование и налоговая эффективность.',
-          lines: [
-            { name: 'Подписки и лицензии', share: 0.46, margin: 0.48 },
-            { name: 'Заказная разработка', share: 0.39, margin: 0.27 },
-            { name: 'Техподдержка SLA', share: 0.15, margin: 0.35 },
-          ],
+          "id": "transport",
+          "label": "Транспорт и логистика",
+          "rate": 11.2,
+          "okved": "49–53",
+          "source": "ФНС, 2025",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": false,
+          "focus": "Контроль себестоимости маршрутов, загрузки транспорта, ГСМ и дебиторской задолженности.",
+          "lines": [
+            {
+              "name": "Перевозки",
+              "share": 0.6,
+              "margin": 0.2
+            },
+            {
+              "name": "Логистические услуги",
+              "share": 0.25,
+              "margin": 0.25
+            },
+            {
+              "name": "Сопутствующие услуги",
+              "share": 0.15,
+              "margin": 0.15
+            }
+          ]
         },
+        {
+          "id": "ecom",
+          "label": "E-commerce и маркетплейсы",
+          "rate": 5.8,
+          "okved": "47.91",
+          "source": "ФНС, 2025: розничная торговля (замещающий показатель)",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": true,
+          "focus": "Точная юнит-экономика по SKU и площадкам, контроль комиссий и логистики, предотвращение заморозки капитала в неликвиде.",
+          "lines": [
+            {
+              "name": "Маркетплейсы",
+              "share": 0.54,
+              "margin": 0.19
+            },
+            {
+              "name": "Собственный e-com",
+              "share": 0.3,
+              "margin": 0.29
+            },
+            {
+              "name": "Офлайн-точки",
+              "share": 0.16,
+              "margin": 0.21
+            }
+          ]
+        },
+        {
+          "id": "it",
+          "label": "IT и разработка ПО",
+          "rate": 15.4,
+          "okved": "62–63",
+          "source": "ФНС, 2025: информация и связь (укрупнённый показатель)",
+          "sourceUrl": "https://www.consultant.ru/document/cons_doc_LAW_55729/46b5b065d9811c15e161f73df1f433342686dda3/",
+          "preliminary": true,
+          "focus": "Экономика команд и часов (utilization), SaaS/подписочные метрики (LTV/CAC), R&D бюджетирование и налоговая эффективность.",
+          "lines": [
+            {
+              "name": "Подписки и лицензии",
+              "share": 0.46,
+              "margin": 0.48
+            },
+            {
+              "name": "Заказная разработка",
+              "share": 0.39,
+              "margin": 0.27
+            },
+            {
+              "name": "Техподдержка SLA",
+              "share": 0.15,
+              "margin": 0.35
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "label": "B2B-услуги и консалтинг",
+          "rate": 10,
+          "okved": "70.22 и смежные",
+          "source": "INRESEARCH, 2025: управленческий консалтинг; методика не подтверждена",
+          "sourceUrl": "https://inresearch.ru/690/",
+          "preliminary": true,
+          "focus": "Рентабельность по проектам и клиентам, загрузка ключевого персонала, контроль ФОТ и кассового планирования по этапам.",
+          "lines": [
+            {
+              "name": "Регулярное сопровождение",
+              "share": 0.52,
+              "margin": 0.34
+            },
+            {
+              "name": "Проектные внедрения",
+              "share": 0.33,
+              "margin": 0.26
+            },
+            {
+              "name": "Консалтинг и аудит",
+              "share": 0.15,
+              "margin": 0.41
+            }
+          ]
+        }
       ],
 
       // Reporting lag presets
@@ -1879,6 +2048,11 @@
      * 4. CORE FINANCIAL MODEL COMPUTATION
      * =========================================================================
      */
+    function computeIndustryBenchmark(revenue, rate) {
+      const costs = revenue / (1 + rate / 100);
+      return { costs, profit: revenue - costs };
+    }
+
     function computeModel() {
       const industry = CONFIG.industries.find((i) => i.id === state.industryId) || CONFIG.industries[0];
       const lag = CONFIG.lags.find((l) => l.id === state.lagId) || CONFIG.lags[1];
@@ -1898,11 +2072,12 @@
       // Differentiated weights for selected control loss zones
       const issuesDelta = selectedIssueObjects.reduce((sum, iss) => sum + iss.weight, 0);
       const baseDelta = lag.kLag + issuesDelta;
-      const adjustedDelta = baseDelta * industry.kInd;
-      const isCapped = adjustedDelta > industry.maxCap;
-      const marginDelta = Math.min(adjustedDelta, industry.maxCap);
+      // Временный сценарий: веса проблем/лага ещё не верифицированы.
+      // Отраслевой ориентир не умножает и не ограничивает эффект.
+      const marginDelta = baseDelta;
 
       const annualRevenueRub = state.revenueMln * 1_000_000;
+      const benchmark = computeIndustryBenchmark(annualRevenueRub, industry.rate);
       const annualUpsideRub = annualRevenueRub * marginDelta;
       const monthlyUpsideRub = annualUpsideRub / 12;
 
@@ -1935,8 +2110,8 @@
         pkg,
         issuesDelta,
         baseDelta,
-        adjustedDelta,
-        isCapped,
+        benchmarkCostsRub: benchmark.costs,
+        benchmarkProfitRub: benchmark.profit,
         marginDelta,
         annualRevenueRub,
         annualUpsideRub,
@@ -2005,7 +2180,7 @@
             return `
               <button
                 type="button"
-                data-industry-id="${ind.id}"
+                data-industry-id="${ind.id}" aria-pressed="${active}"
                 class="industry-btn text-left px-3.5 py-2.5 rounded-xl border transition-all ${
                   active
                     ? 'bg-navy-950 border-gold-400 text-gold-300 shadow-md shadow-gold-400/10'
@@ -2014,13 +2189,25 @@
               >
                 <div class="text-xs font-semibold leading-snug">${ind.label}</div>
                 <div class="text-[11px] mt-0.5 tabular-nums ${active ? 'text-emerald-400 font-semibold' : 'text-sky-300/75'}">
-                  Коэф. ×${formatNumber(ind.kInd, 2)} • до ${formatNumber(ind.maxCap * 100, 1)}%
+                  Рентабельность ${formatNumber(ind.rate, 1)}%${ind.preliminary ? '*' : ''}
                 </div>
               </button>
             `;
           })
           .join('');
       }
+
+      const benchmark = document.getElementById('industryBenchmark');
+      const selected = CONFIG.industries.find(i => i.id === state.industryId) || CONFIG.industries[0];
+      const reference = computeIndustryBenchmark(state.revenueMln * 1000000, selected.rate);
+      const sourceLink = i => `<a class="underline text-sky-300 hover:text-gold-300" href="${i.sourceUrl}" target="_blank" rel="noopener noreferrer">${i.source}</a>`;
+      if (benchmark) benchmark.innerHTML = `
+        <div class="flex flex-wrap justify-between gap-2"><strong class="text-gold-300">${selected.label}</strong><strong class="text-emerald-400">${formatNumber(selected.rate, 1)}%${selected.preliminary ? '*' : ''}</strong></div>
+        <div>Источник: ${sourceLink(selected)}${selected.preliminary ? ' • предварительный ориентир' : ''}</div>
+        <div class="grid grid-cols-2 gap-2"><div>Расчетные затраты<br><strong class="text-sky-50">${formatRublesCompact(reference.costs)}</strong></div><div>Расчетная прибыль от продаж<br><strong class="text-emerald-400">${formatRublesCompact(reference.profit)}</strong></div></div>
+        <div class="text-sky-300">Это отраслевой ориентир при указанной выручке, а не фактическая, минимальная или дополнительная прибыль бизнеса.</div>`;
+      const table = document.getElementById('industryReferenceRows');
+      if (table && !table.children.length) table.innerHTML = CONFIG.industries.map(i => `<tr class="border-t border-navy-700"><td class="py-2 pr-2">${i.label}<div class="text-sky-300/80">${i.okved}</div></td><td class="py-2 pr-2 text-emerald-300 whitespace-nowrap">${formatNumber(i.rate, 1)}%${i.preliminary ? '*' : ''}</td><td class="py-2">${sourceLink(i)}</td></tr>`).join('');
 
       // Render Reporting Lag Buttons
       const lagGrid = document.getElementById('lagGrid');
@@ -2095,12 +2282,10 @@
     }
 
     function renderCalculatorOutput(m) {
-      const kIndFmt = formatNumber(m.industry.kInd, 2);
-      const capFmt = formatNumber(m.industry.maxCap * 100, 1);
+      const rateFmt = formatNumber(m.industry.rate, 1);
       const lagPct = formatNumber(m.lag.kLag * 100, 2);
       const issuesPct = formatNumber(m.issuesDelta * 100, 2);
       const basePct = formatNumber(m.baseDelta * 100, 2);
-      const adjustedPct = formatNumber(m.adjustedDelta * 100, 2);
       const finalPct = formatNumber(m.marginDelta * 100, 2);
 
       const setText = (id, text) => {
@@ -2108,12 +2293,14 @@
         if (el) el.textContent = text;
       };
 
-      setText('calcIndustryBadge', `Отрасль: ${m.industry.label} (×${kIndFmt})`);
+      setText('calcIndustryBadge', `Отрасль: ${m.industry.label} (${rateFmt}%${m.industry.preliminary ? '*' : ''})`);
+      setText('outBenchmarkCosts', formatRublesCompact(m.benchmarkCostsRub));
+      setText('outBenchmarkProfit', formatRublesCompact(m.benchmarkProfitRub));
       setText('calcRevenueBadge', `${formatRevenueShort(state.revenueMln)}/год`);
       setText('outAnnualUpside', `+${formatRublesCompact(m.annualUpsideRub)}`);
       setText('outMonthlyUpside', `+${formatRublesCompact(m.monthlyUpsideRub)}/мес`);
       setText('outMarginDelta', `+${finalPct} п.п.`);
-      setText('outCapNote', m.isCapped ? `сработал потолок отрасли: ${capFmt}%` : `потолок отрасли: ${capFmt}%`);
+      setText('outCapNote', 'Рабочий сценарий, веса не подтверждены');
       setText('outRoi', `${Math.round(m.roiPct)}%`);
       setText('outRoiPkgNote', `к пакету ${formatNumber(m.pkg.price / 1000, 0)} тыс. ₽/мес`);
       setText('outLagShift', m.lag.shiftText);
@@ -2130,11 +2317,11 @@
           <div class="p-3 rounded-xl bg-navy-900 border border-navy-700 space-y-1.5 tabular-nums">
             <div><strong class="text-gold-300">1. База потерь:</strong> Лаг «${m.lag.label}» (<span class="text-emerald-400">+${lagPct}%</span>) + Зоны потерь (<span class="text-emerald-400">+${issuesPct}%</span>) = <strong class="text-white">${basePct}%</strong></div>
             <div class="text-[10px] text-sky-300/75">Выбрано: ${issuesBreakdown}</div>
-            <div><strong class="text-gold-300">2. Отраслевой множитель:</strong> ${basePct}% × <span class="text-emerald-400">${kIndFmt}</span> = ${adjustedPct}%${m.isCapped ? ` → ограничено потолком <strong class="text-gold-300">${capFmt}%</strong>` : ''} → итого <strong class="text-emerald-400">+${finalPct} п.п.</strong></div>
+            <div><strong class="text-gold-300">2. Отраслевой ориентир:</strong> R = ${rateFmt}%${m.industry.preliminary ? '*' : ''}; затраты = выручка / (1 + R/100) = ${formatRublesCompact(m.benchmarkCostsRub)}; прибыль от продаж = выручка − затраты = <strong class="text-emerald-400">${formatRublesCompact(m.benchmarkProfitRub)}</strong>. Отрасль не задаёт прирост.</div>
             <div><strong class="text-gold-300">3. Годовой эффект:</strong> ${formatRevenueShort(state.revenueMln)} × ${finalPct}% = <strong class="text-emerald-400">+${formatRublesCompact(m.annualUpsideRub)}/год</strong></div>
             <div><strong class="text-gold-300">4. Окупаемость (ROI):</strong> (${formatRublesCompact(m.annualUpsideRub)} − ${formatRublesCompact(m.annualPkgCostRub)}) / ${formatRublesCompact(m.annualPkgCostRub)} = <strong class="text-emerald-400">${Math.round(m.roiPct)}%</strong></div>
           </div>
-          <p>Расчет носит консервативный характер и уточняется на 30-минутной диагностике вашей текущей отчетности.</p>
+          <p>Сценарий экономического эффекта пока условный: веса проблем и лага не подтверждены; до разработки справочников № 2–3 не является прогнозом.</p>
         `;
       }
 
@@ -2142,10 +2329,10 @@
       const footnoteEl = document.getElementById('industryCoeffFootnote');
       if (footnoteEl) {
         footnoteEl.innerHTML = `
-          <span class="font-semibold text-gold-300">Отраслевой коэффициент (${m.industry.label}):</span>
-          <span class="font-bold text-emerald-400 tabular-nums">×${kIndFmt}</span>
-          <span class="text-sky-300/80 tabular-nums">(потолок ${capFmt}% от выручки)</span>.
-          ${m.industry.coeffNote}
+          <span class="font-semibold text-gold-300">Отраслевой ориентир (${m.industry.label}):</span>
+          <strong class="text-emerald-400">${rateFmt}%${m.industry.preliminary ? '*' : ''}</strong>.
+          <a href="${m.industry.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-sky-300">${m.industry.source}</a>.
+          Расчетная прибыль от продаж: ${formatRublesCompact(m.benchmarkProfitRub)}. Не гарантия и не эффект услуг CFO.
         `;
       }
 
@@ -2228,9 +2415,9 @@
       if (!body) return;
 
       const monthlyRev = m.annualRevenueRub / 12;
-      const baseNetProfitYear = m.annualRevenueRub * m.industry.baseNetMargin;
+      const baseNetProfitYear = m.benchmarkProfitRub;
       const targetNetProfitYear = baseNetProfitYear + m.annualUpsideRub;
-      const targetMarginPct = (m.industry.baseNetMargin + m.marginDelta) * 100;
+      const targetMarginPct = (m.benchmarkProfitRub + m.annualUpsideRub) / m.annualRevenueRub * 100;
 
       if (state.activeDashTab === 'pnl') {
         const linesHtml = m.industry.lines
@@ -2264,18 +2451,18 @@
               <p class="text-[11px] text-sky-200/75 mt-0.5">Закрытие ОПиУ к 3–5 числу</p>
             </div>
             <div class="p-4 rounded-xl bg-navy-950 border border-navy-700">
-              <p class="text-[11px] text-sky-300/80">Чистая прибыль (текущий бенчмарк)</p>
+              <p class="text-[11px] text-sky-300/80">Расчетная прибыль от продаж</p>
               <p class="text-xl font-bold text-sky-100 mt-1 tabular-nums">${formatRublesCompact(baseNetProfitYear)}/год</p>
-              <p class="text-[11px] text-sky-300/75 mt-0.5">Базовая ROS отрасли: ${formatNumber(m.industry.baseNetMargin * 100, 1)}%</p>
+              <p class="text-[11px] text-sky-300/75 mt-0.5">Рентабельность затрат: ${formatNumber(m.industry.rate, 1)}%${m.industry.preliminary ? '*' : ''}</p>
             </div>
             <div class="p-4 rounded-xl bg-emerald-950/50 border border-emerald-500/45">
-              <p class="text-[11px] text-sky-200">Целевая прибыль после автоматизации</p>
+              <p class="text-[11px] text-sky-200">Условная прибыль после улучшений</p>
               <p class="text-xl font-bold text-emerald-400 mt-1 tabular-nums">${formatRublesCompact(targetNetProfitYear)}/год</p>
               <p class="text-[11px] text-emerald-300 mt-0.5">ROS: ${formatNumber(targetMarginPct, 2)}% (+${formatNumber(m.marginDelta * 100, 2)} п.п.)</p>
             </div>
           </div>
           <div class="space-y-2.5">
-            <p class="text-xs font-semibold text-gold-300">Разрез маржинальности по направлениям (${m.industry.label}):</p>
+            <p class="text-xs font-semibold text-gold-300">Иллюстративный пример маржинальности по направлениям (${m.industry.label}):</p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3">${linesHtml}</div>
           </div>
         `;
@@ -2357,7 +2544,7 @@
           <div class="p-5 rounded-xl bg-navy-950 border border-navy-700 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-navy-700 pb-3">
               <div>
-                <p class="text-xs font-semibold text-gold-300">Факторная декомпозиция прироста чистой прибыли</p>
+                <p class="text-xs font-semibold text-gold-300">Иллюстративная декомпозиция эффекта</p>
                 <p class="text-[11px] text-sky-300/80 mt-0.5">За счет каких управленческих рычагов формируется годовой эффект</p>
               </div>
               <div class="text-right">
@@ -2526,7 +2713,7 @@
 
               <div class="pt-4 border-t border-navy-700 space-y-3">
                 <div class="flex items-center justify-between text-xs tabular-nums">
-                  <span class="text-sky-300/80">Прогноз ROI (12 мес.):</span>
+                  <span class="text-sky-300/80">Условный ROI (12 мес.):</span>
                   <strong class="text-emerald-400 font-bold">${pkgRoi}%</strong>
                 </div>
                 <div class="w-full py-2.5 px-4 rounded-xl text-center text-xs font-semibold transition-colors ${
@@ -2556,11 +2743,12 @@
         '',
         'Параметры моего расчета:',
         `${companyPart}— Годовая выручка: ${formatRevenueShort(state.revenueMln)}/год`,
-        `— Отрасль: ${m.industry.label} (отраслевой коэф. ×${formatNumber(m.industry.kInd, 2)})`,
+        `— Отрасль: ${m.industry.label} (ориентир ${formatNumber(m.industry.rate, 1)}% к затратам; ${m.industry.source})`,
+        `— Расчетная прибыль от продаж: ${formatRublesCompact(m.benchmarkProfitRub)}`,
         `— Текущее закрытие отчетности: ${m.lag.label}`,
         `— Приоритетные задачи: ${issuesText}`,
-        `— Расчетный потенциал: +${formatRublesCompact(m.annualUpsideRub)}/год (+${formatNumber(m.marginDelta * 100, 2)} п.п. к рентабельности)`,
-        `— Интересующий формат: «${m.pkg.name}» (${m.pkg.priceDisplay}/мес, прогноз ROI ${Math.round(m.roiPct)}%)`,
+        `— Условный сценарий: +${formatRublesCompact(m.annualUpsideRub)}/год (+${formatNumber(m.marginDelta * 100, 2)} п.п. к марже от выручки)`,
+        `— Интересующий формат: «${m.pkg.name}» (${m.pkg.priceDisplay}/мес, условный ROI ${Math.round(m.roiPct)}%)`,
         '',
         'Хотел(а) бы обсудить план автоматизации и формат работы на 30-минутной встрече.',
       ].join('\n');
@@ -2602,12 +2790,10 @@
           ? `Подготовлено для: <strong style="color:#f4d378;">${state.companyName.trim()}</strong>`
           : 'Персональный финансовый расчет (Executive Business Case)';
 
-      const kIndFmt = formatNumber(m.industry.kInd, 2);
-      const capFmt = formatNumber(m.industry.maxCap * 100, 1);
+      const rateFmt = formatNumber(m.industry.rate, 1);
       const lagPct = formatNumber(m.lag.kLag * 100, 2);
       const issuesPct = formatNumber(m.issuesDelta * 100, 2);
       const basePct = formatNumber(m.baseDelta * 100, 2);
-      const adjustedPct = formatNumber(m.adjustedDelta * 100, 2);
       const finalPct = formatNumber(m.marginDelta * 100, 2);
 
       // Use local dataURL if uploaded by user; otherwise crisp monogram badge (prevents CORS taint in html2canvas)
@@ -2687,17 +2873,17 @@
           <table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:0 -8px 12px -8px;">
             <tr>
               <td style="width:38%;vertical-align:top;background:#091328;border:1.5px solid #eab840;border-radius:9px;padding:10px 12px;">
-                <div style="font-size:9px;color:#bae6fd;text-transform:uppercase;letter-spacing:0.5px;">Годовой экономический эффект</div>
+                <div style="font-size:9px;color:#bae6fd;text-transform:uppercase;letter-spacing:0.5px;">Условный годовой эффект</div>
                 <div style="font-size:19px;font-weight:700;color:#34d399;margin-top:3px;">+${formatRublesCompact(m.annualUpsideRub)}</div>
                 <div style="font-size:9.5px;color:#f0f7ff;margin-top:2px;">Ориентир: +${formatRublesCompact(m.monthlyUpsideRub)}/мес</div>
               </td>
               <td style="width:31%;vertical-align:top;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;">
-                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Прирост рентабельности</div>
+                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Условный прирост маржи к выручке</div>
                 <div style="font-size:18px;font-weight:700;color:#047857;margin-top:3px;">+${finalPct} п.п.</div>
-                <div style="font-size:9.5px;color:#334155;margin-top:2px;">Коэф. ×${kIndFmt} • Потолок ${capFmt}%</div>
+                <div style="font-size:9.5px;color:#334155;margin-top:2px;">R затрат: ${rateFmt}%${m.industry.preliminary ? '*' : ''}</div>
               </td>
               <td style="width:31%;vertical-align:top;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;">
-                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Прогноз ROI (12 мес.)</div>
+                <div style="font-size:9px;color:#475569;text-transform:uppercase;letter-spacing:0.5px;">Условный ROI (12 мес.)</div>
                 <div style="font-size:18px;font-weight:700;color:#047857;margin-top:3px;">${Math.round(m.roiPct)}%</div>
                 <div style="font-size:9.5px;color:#334155;margin-top:2px;">к пакету ${formatNumber(m.pkg.price / 1000, 0)} тыс. ₽/мес</div>
               </td>
@@ -2717,8 +2903,8 @@
                   <div style="font-size:12.5px;font-weight:700;color:#047857;margin-top:2px;">${formatRevenueShort(state.revenueMln)}/год</div>
                 </td>
                 <td style="width:33.33%;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
-                  <div style="font-size:9px;color:#64748b;">Отрасль и множитель</div>
-                  <div style="font-size:11px;font-weight:700;color:#091328;margin-top:2px;">${m.industry.label} (<span style="color:#047857;">×${kIndFmt}</span>)</div>
+                  <div style="font-size:9px;color:#64748b;">Отрасль и R затрат</div>
+                  <div style="font-size:11px;font-weight:700;color:#091328;margin-top:2px;">${m.industry.label} (<span style="color:#047857;">${rateFmt}%${m.industry.preliminary ? '*' : ''}</span>)</div>
                 </td>
                 <td style="width:33.33%;background:#ffffff;border:1px solid #e2e8f0;border-radius:7px;padding:6px 9px;">
                   <div style="font-size:9px;color:#64748b;">Текущий лаг отчетности</div>
@@ -2736,10 +2922,10 @@
             <div style="background:#eef2ff;border:1px solid #c7d2fe;border-radius:7px;padding:8px 10px;font-size:9.8px;color:#1e293b;line-height:1.45;">
               <div style="font-weight:700;color:#091328;margin-bottom:3px;">Пошаговый расчет образования прироста прибыли:</div>
               <div><strong>Шаг А (База потерь):</strong> Лаг отчетности (<strong style="color:#047857;">+${lagPct}%</strong>) + Сумма весов выбранных зон (<strong style="color:#047857;">+${issuesPct}%</strong>) = <strong>${basePct}%</strong></div>
-              <div><strong>Шаг Б (Отраслевая поправка):</strong> ${basePct}% × Отраслевой коэф. <strong>${kIndFmt}</strong> = ${adjustedPct}%${m.isCapped ? ` (ограничено консервативным потолком отрасли <strong>${capFmt}%</strong>)` : ` (в пределах потолка отрасли ${capFmt}%)`} → Итоговый прирост рентабельности <strong style="color:#047857;">ΔM = +${finalPct} п.п.</strong></div>
+               <div><strong>Шаг Б (Отраслевой ориентир):</strong> Затраты = выручка / (1 + R/100) = ${formatRublesCompact(m.benchmarkCostsRub)}; прибыль от продаж = выручка − затраты = <strong>${formatRublesCompact(m.benchmarkProfitRub)}</strong>.</div>
               <div><strong>Шаг В (Денежный эффект):</strong> Годовая выручка <strong>${formatRevenueShort(state.revenueMln)}</strong> × <strong>${finalPct}%</strong> = <strong style="color:#047857;">+${formatRublesCompact(m.annualUpsideRub)}/год</strong> (или <strong style="color:#047857;">+${formatRublesCompact(m.monthlyUpsideRub)}/мес</strong>)</div>
               <div><strong>Шаг Г (Окупаемость ROI):</strong> (${formatRublesCompact(m.annualUpsideRub)} − ${formatRublesCompact(m.annualPkgCostRub)}) / ${formatRublesCompact(m.annualPkgCostRub)} × 100% = <strong style="color:#047857;">${Math.round(m.roiPct)}%</strong></div>
-              <div style="color:#475569;margin-top:3px;font-size:9px;"><em>Обоснование коэффициента (${m.industry.label}):</em> ${m.industry.coeffNote}</div>
+               <div style="color:#475569;margin-top:3px;font-size:9px;">Источник R: <a href="${m.industry.sourceUrl}">${m.industry.source}</a>${m.industry.preliminary ? ' (предварительный ориентир)' : ''}. Эффект и ROI — условный сценарий; веса проблем ещё не подтверждены.</div>
             </div>
           </div>
 
@@ -3227,8 +3413,12 @@
             calculator_context: {
               annual_revenue_mln_rub: state.revenueMln,
               industry: m.industry.label,
-              industry_multiplier: m.industry.kInd,
-              industry_margin_cap_pp: Number((m.industry.maxCap * 100).toFixed(1)),
+              industry_cost_profitability_pct: m.industry.rate,
+              industry_benchmark_source: m.industry.source,
+              industry_benchmark_preliminary: m.industry.preliminary,
+              benchmark_sales_profit_rub: m.benchmarkProfitRub,
+              benchmark_costs_rub: m.benchmarkCostsRub,
+              economic_effect_status: 'unverified_scenario',
               reporting_lag: m.lag.label,
               selected_issues: m.selectedIssueObjects.map((i) => ({
                 tag: i.tag,
